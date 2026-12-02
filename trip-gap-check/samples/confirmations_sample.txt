@@ -1,0 +1,20 @@
+SYNTHETIC SAMPLE: invented confirmation emails for trying AI mode. Not real bookings.
+
+---
+Subject: Your booking is confirmed - Casa Alfama, Lisbon
+Check-in: Saturday 10 April 2027 from 15:00
+Check-out: Tuesday 13 April 2027 until 11:00
+Guests: 2 adults. Reservation 88231 (synthetic)
+
+---
+Subject: E-ticket XA 210
+Atlanta (ATL) 18:40 Fri 09 Apr 2027  ->  Lisbon (LIS) 08:05 Sat 10 Apr 2027
+Seat 23C. Booking ref QX7P2L (synthetic)
+
+---
+Subject: Train ticket TR 9131
+13/04/2027  Lisboa Oriente 09:00  ->  Porto Campanha 11:50  Coach 4, seat 61
+
+---
+Subject: Ribeira Guesthouse - reservation received
+Arrival 14 Apr 2027, departure 16 Apr 2027. Check-in after 3pm, check-out by 11am.
