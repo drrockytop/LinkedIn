@@ -1,0 +1,11 @@
+kind,start,start_tz,end,end_tz,origin,destination,ref,notes
+# SYNTHETIC SAMPLE DATA: invented trip and bookings for demonstration only,,,,,,,,
+flight,2027-04-09 18:40,America/New_York,2027-04-10 08:05,Europe/Lisbon,Atlanta/ATL,Lisbon/LIS,XA 210,overnight
+hotel,2027-04-10 15:00,Europe/Lisbon,2027-04-13 11:00,Europe/Lisbon,Lisbon,Lisbon,Casa Alfama,3 nights
+train,2027-04-13 09:00,Europe/Lisbon,2027-04-13 11:50,Europe/Lisbon,Lisbon/Oriente,Porto/Campanha,TR 9131,
+activity,2027-04-13 20:00,Europe/Lisbon,2027-04-13 22:30,Europe/Lisbon,Lisbon,Lisbon,Fado dinner,booked weeks ago
+hotel,2027-04-14 15:00,Europe/Lisbon,2027-04-16 11:00,Europe/Lisbon,Porto,Porto,Ribeira Guesthouse,
+activity,2027-04-14 16:00,Europe/Lisbon,2027-04-14 17:30,Europe/Lisbon,Porto,Porto,Cellar tour,
+car,2027-04-15 08:30,Europe/Lisbon,2027-04-16 10:00,Europe/Lisbon,Porto,Porto,Compact car,Douro day trip
+flight,2027-04-16 06:10,Europe/Lisbon,2027-04-16 08:40,Europe/London,Porto/OPO,London/LGW,XA 482,
+flight,2027-04-16 11:10,Europe/London,2027-04-16 15:05,America/New_York,London/LHR,Atlanta/ATL,XA 77,separate ticket
