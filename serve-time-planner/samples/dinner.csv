@@ -1,0 +1,19 @@
+dish,step,minutes,resource,temp_f,racks,hold_min
+Roast turkey,Season and truss,20,hands,,,15
+Roast turkey,Roast,180,oven,325,2,
+Roast turkey,Rest under foil,40,passive,,,
+Roast turkey,Carve,15,hands,,,
+Stuffing,Assemble,20,hands,,,20
+Stuffing,Bake covered,45,oven,350,1,
+Green bean casserole,Assemble,15,hands,,,15
+Green bean casserole,Bake,30,oven,350,1,
+Dinner rolls,Bake,15,oven,375,1,10
+Mashed potatoes,Peel and cut,20,hands,,,30
+Mashed potatoes,Boil,25,burner,,,
+Mashed potatoes,Mash,10,hands,,,
+Gravy,Whisk and simmer,15,burner,,,10
+Cranberry sauce,Simmer,15,burner,,,240
+Cranberry sauce,Chill,120,passive,,,
+Pumpkin pie,Bake hot,15,oven,425,1,300
+Pumpkin pie,Bake low,45,oven,350,1,
+Pumpkin pie,Cool,120,passive,,,
