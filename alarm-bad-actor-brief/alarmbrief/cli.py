@@ -16,6 +16,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("journal", help="alarm journal CSV, or 'sample' for the bundled synthetic journal")
     p.add_argument("--top", type=int, default=TOP_N, help=f"bad actors to list (default {TOP_N})")
     p.add_argument("--json", action="store_true", help="JSON output")
+    p.add_argument("--html", metavar="PATH", help="also write a self-contained dashboard page to PATH")
     p.add_argument("--ai", action="store_true", help="add a Claude-drafted meeting worklist (needs ANTHROPIC_API_KEY)")
     p.add_argument("--version", action="version", version=__version__)
     args = p.parse_args(argv)
@@ -27,6 +28,12 @@ def main(argv: list[str] | None = None) -> int:
             events, source = load(args.journal), args.journal
         brief = analyze(events, args.top)
         print(render_json(brief) if args.json else render_text(brief, source), end="")
+        if args.html:
+            from .dashboard import render_html
+
+            with open(args.html, "w", encoding="utf-8") as fh:
+                fh.write(render_html(brief, events, source))
+            print(f"Dashboard written to {args.html}", file=sys.stderr)
         if args.ai:
             from .ai import worklist
 

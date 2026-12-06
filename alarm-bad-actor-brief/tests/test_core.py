@@ -111,3 +111,13 @@ def test_cli_json_and_missing_key(capsys, monkeypatch):
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
     assert main(["sample", "--ai"]) == 2
     assert "ANTHROPIC_API_KEY" in capsys.readouterr().err
+
+
+def test_dashboard_is_self_contained_and_uses_real_numbers(tmp_path, capsys):
+    import re
+    out = tmp_path / "dash.html"
+    assert main(["sample", "--html", str(out)]) == 0
+    page = out.read_text()
+    assert '"total":715' in page and '"cum":61.3' in page
+    assert re.findall(r'(?:src|href)=["\']https?://', page) == []
+    assert "Synthetic sample data" in page and "Advisory only" in page

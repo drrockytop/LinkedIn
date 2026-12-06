@@ -78,6 +78,8 @@ alarm-brief journal.csv --top 20     # longer bad-actor list
 alarm-brief journal.csv --json       # machine-readable
 ```
 
+Add `--html dashboard.html` to any run to also write a self-contained dashboard page: it replays the journal hour by hour, then holds on the brief (KPIs, alarms per hour with floods marked, the bad-actor Pareto, standing, chattering and priority mix). Open it in any browser; it makes no network requests.
+
 Thresholds live at the top of `alarmbrief/core.py`. Set them to match your site's alarm philosophy.
 
 ## AI mode (optional)
