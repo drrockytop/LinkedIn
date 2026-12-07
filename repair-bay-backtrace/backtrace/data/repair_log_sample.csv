@@ -1,0 +1,81 @@
+seq,timestamp,shift,found_at,note
+10410,2026-03-02 06:36,A,Final Line Audit,"TPMS light on, RR tire low pressure"
+10412,2026-03-02 06:44,A,Final Line Audit,fuel line clip missing at tank
+10413,2026-03-02 06:48,A,CVIS Lights,LH rear window switch inop
+10415,2026-03-02 06:56,A,Roll & Brake,RH stabilizer link no torque mark
+10416,2026-03-02 07:00,A,Paint Audit,orange peel on hood
+10418,2026-03-02 07:08,A,Final Line Audit,driver seat rear bolt loose
+10419,2026-03-02 07:12,A,Final Line Audit,RH mirror loose
+10420,2026-03-02 07:16,A,Water Test,"LH fr door seal n/s at a-pillar, water on carpet"
+10421,2026-03-02 07:20,A,CVIS Lights,backup camera no image
+10423,2026-03-02 07:28,A,Final Line Audit,coolant low in reservoir
+10424,2026-03-02 07:32,A,Final Line Audit,2nd row headrest missing
+10425,2026-03-02 07:36,A,Water Test,backlite wet at lower edge
+10427,2026-03-02 07:44,A,Paint Audit,paint run on LH quarter
+10428,2026-03-02 07:48,A,Water Test,RH rr door seal not seated at bottom
+10431,2026-03-02 08:00,A,Final Line Audit,brake fluid overfill
+10432,2026-03-02 08:04,A,Final Line Audit,liftgate hard to close
+10435,2026-03-02 08:16,A,Roll & Brake,"clunk over bumps, LH strut top nut loose"
+10437,2026-03-02 08:24,A,Final Line Audit,coolant low in reservoir
+10437,2026-03-02 08:24,A,Final Line Audit,door seal not seated LH rear
+10439,2026-03-02 08:32,A,CVIS Lights,"radio no power, conn at back of radio loose"
+10446,2026-03-02 09:00,A,Water Test,"LF door seal not seated, reseated"
+10447,2026-03-02 09:04,A,Paint Audit,"dirt nib on roof, polished"
+10447,2026-03-02 09:04,A,Roll & Brake,ABS light on at start
+10449,2026-03-02 09:12,A,Final Line Audit,liftgate hard to close
+10455,2026-03-02 09:36,A,Roll & Brake,LH tie rod jam nut loose
+10457,2026-03-02 09:44,A,Roll & Brake,brake line not clipped at rr axle
+10458,2026-03-02 09:48,A,Final Line Audit,LH front door sits high at belt
+10462,2026-03-02 10:04,A,Final Line Audit,console rattle at shifter bezel
+10463,2026-03-02 10:08,A,Final Line Audit,loose clip rattling somewhere RR
+10464,2026-03-02 10:12,A,Final Line Audit,wind noise RH side over 50
+10475,2026-03-02 10:56,A,Roll & Brake,LH tie rod jam nut loose
+10477,2026-03-02 11:04,A,CVIS Lights,LH headlamp aim high
+10479,2026-03-02 11:12,A,Final Line Audit,console rattle at shifter bezel
+10483,2026-03-02 11:28,A,Final Line Audit,IP harness connector n/s behind glovebox
+10493,2026-03-02 12:08,A,Final Line Audit,small ding RH front fender
+10494,2026-03-02 12:12,A,Roll & Brake,brake line not clipped at rr axle
+10496,2026-03-02 12:20,A,Final Line Audit,LH front door sits high at belt
+10502,2026-03-02 12:44,A,Final Line Audit,instrument cluster connector not seated
+10508,2026-03-02 13:08,A,Final Line Audit,brake fluid overfill
+10509,2026-03-02 13:12,A,Paint Audit,paint run on LH quarter
+10512,2026-03-02 13:24,A,Final Line Audit,washer fluid empty
+10517,2026-03-02 13:44,A,Roll & Brake,pulls right at 40 mph
+10530,2026-03-02 14:36,B,Roll & Brake,"clunk over bumps, LH strut top nut loose"
+10538,2026-03-02 15:08,B,Water Test,w/s leaking at upper RH corner
+10539,2026-03-02 15:12,B,Final Line Audit,washer fluid empty
+10542,2026-03-02 15:24,B,Paint Audit,"dirt nib on roof, polished"
+10543,2026-03-02 15:28,B,Roll & Brake,RH stabilizer link no torque mark
+10544,2026-03-02 15:32,B,Final Line Audit,2nd row headrest missing
+10545,2026-03-02 15:36,B,Final Line Audit,hood gap tight at RH fender
+10547,2026-03-02 15:44,B,Final Line Audit,driver seat rear bolt loose
+10548,2026-03-02 15:48,B,CVIS Lights,LH rear window switch inop
+10549,2026-03-02 15:52,B,Paint Audit,orange peel on hood
+10550,2026-03-02 15:56,B,Final Line Audit,fuel line clip missing at tank
+10550,2026-03-02 15:56,B,Final Line Audit,"scratch on LH quarter, light"
+10557,2026-03-02 16:24,B,Final Line Audit,hood gap tight at RH fender
+10561,2026-03-02 16:40,B,CVIS Lights,"radio no power, conn at back of radio loose"
+10562,2026-03-02 16:44,B,Final Line Audit,IP harness connector n/s behind glovebox
+10567,2026-03-02 17:04,B,Final Line Audit,RH door trim panel loose at upper clips
+10572,2026-03-02 17:24,B,Final Line Audit,RH mirror loose
+10578,2026-03-02 17:48,B,Final Line Audit,RH door trim panel loose at upper clips
+10579,2026-03-02 17:52,B,Final Line Audit,missing owner manual
+10584,2026-03-02 18:12,B,Final Line Audit,"TPMS light on, RR tire low pressure"
+10591,2026-03-02 18:40,B,Final Line Audit,instrument cluster connector not seated
+10596,2026-03-02 19:00,B,Water Test,backlite wet at lower edge
+10598,2026-03-02 19:08,B,Water Test,w/s leaking at upper RH corner
+10600,2026-03-02 19:16,B,Final Line Audit,grease smear on headliner
+10603,2026-03-02 19:28,B,Final Line Audit,LH fr wheel nut no torque mark
+10604,2026-03-02 19:32,B,Final Line Audit,RH mirror loose
+10604,2026-03-02 19:32,B,Final Line Audit,trim scuff on b-pillar
+10605,2026-03-02 19:36,B,Roll & Brake,brake line not clipped at rr axle
+10607,2026-03-02 19:44,B,Water Test,backlite wet at lower edge
+10611,2026-03-02 20:00,B,Final Line Audit,lug nut no torque mark RH rear
+10614,2026-03-02 20:12,B,Roll & Brake,LH tie rod jam nut loose
+10618,2026-03-02 20:28,B,Roll & Brake,"wheel nut loose LH rear, retorqued"
+10626,2026-03-02 21:00,B,Final Line Audit,RF wheel nut no torque mark
+10632,2026-03-02 21:24,B,Final Line Audit,wheel nut no torque mark LR
+10636,2026-03-02 21:40,B,Roll & Brake,RH stabilizer link no torque mark
+10637,2026-03-02 21:44,B,Final Line Audit,"squeak behind dash at idle, could not find"
+10637,2026-03-02 21:44,B,Water Test,w/s leaking at upper RH corner
+10638,2026-03-02 21:48,B,Final Line Audit,"LH fr wheel nut - trq mark missing, checked ok"
