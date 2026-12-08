@@ -1,0 +1,37 @@
+REPAIR BAY BACKTRACE | Line A synthetic sample
+80 repair notes across units 10410-10638 (229 units)
+Mapped to a station: 71 of 80 (high 66, medium 4, low 1)
+
+RESPONSIBLE STATION PARETO
+  code station                           notes  share   cum
+  T3   Trim 3 - Glass and seals             10    14%   14%  ######
+  C2   Chassis 2 - Suspension                9    13%   27%  #####
+  C3   Chassis 3 - Wheels and tires          8    11%   38%  #####
+  B1   Body - Closure fit                    7    10%   48%  ####
+  T1   Trim 1 - IP and harness               7    10%   58%  ####
+  T2   Trim 2 - Door line                    7    10%   68%  ####
+  F1   Final 1 - Fluid fill                  6     8%   76%  ###
+  F2   Final 2 - Seats and console           6     8%   85%  ###
+  P1   Paint - Topcoat                       6     8%   93%  ###
+  C1   Chassis 1 - Brake and fuel lines      5     7%  100%  ###
+
+REPEAT DEFECTS (3+ hits inside 30 units)
+  ACTIVE C3  wheel nut / no torque mark      6x  units 10603-10638  last B shift
+  quiet  T3  door seal / not seated          4x  units 10420-10446  last A shift
+  -> Feed back now: C3 (wheel nut)
+
+REVIEW QUEUE (10 notes the rules could not place with confidence)
+  10421  --   backup camera no image
+  10447  --   ABS light on at start
+  10463  --   loose clip rattling somewhere RR
+  10464  C2?  wind noise RH side over 50
+  10477  --   LH headlamp aim high
+  10517  --   pulls right at 40 mph
+  10550  --   scratch on LH quarter, light
+  10579  --   missing owner manual
+  10600  --   grease smear on headliner
+  10604  --   trim scuff on b-pillar
+
+Advisory only. Station mapping is a starting point for the quality feedback
+conversation. It does not replace containment, root cause work, or your
+plant's quality procedures.
