@@ -69,7 +69,7 @@ PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8">
 .row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:11px}.item{display:flex;justify-content:space-between;font-size:15px;padding:2px 0}
 .call{display:flex;align-items:center;gap:16px;padding:12px 18px;border:1px solid var(--hot);border-radius:14px;background:#1F1A19}
 .call .big{font-size:36px;font-weight:800;color:var(--hot);letter-spacing:-.5px}.call .txt{font-size:18px;font-weight:600;line-height:1.3}
-svg text{fill:var(--ink);font-family:Inter,Arial,sans-serif}button{background:none;border:1px solid var(--line);color:var(--mute);border-radius:8px;padding:5px 10px;cursor:pointer;font-size:12.5px}
+svg text{font-family:Inter,Arial,sans-serif}svg text:not([fill]){fill:var(--ink)}button{background:none;border:1px solid var(--line);color:var(--mute);border-radius:8px;padding:5px 10px;cursor:pointer;font-size:12.5px}
 .foot{font-size:11.5px;text-align:center;color:var(--mute)}
 </style></head><body><div class="app" id="app">
 <div class="bar"><div class="brand"><div class="logo">AB</div><b>Alarm Bad-Actor Brief</b><span class="chip" id="src"></span></div>
