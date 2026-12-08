@@ -2,6 +2,8 @@
 
 Workbench #2 (rebuilt). Find the few alarms making most of the console noise, and walk into the rationalization meeting with a one-page brief.
 
+![Alarm Bad-Actor Brief dashboard on the synthetic sample week](docs/dashboard.jpg)
+
 Point it at a CSV alarm journal from one operator console. It reports:
 
 - the top bad actors, with each tag's share and cumulative share of all alarms
