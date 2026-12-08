@@ -1,5 +1,7 @@
 # Repair Bay Backtrace
 
+![Repair Bay Backtrace dashboard on the synthetic Line A sample](docs/dashboard.jpg)
+
 Trace end-of-line repair notes back to the station that most likely caused them, and flag the defects that keep repeating.
 
 In a vehicle assembly plant, the repair bay, water test, roll and brake, and final audit all write free-text notes: "LH fr wheel nut no torque mark", "w/s leaking at upper RH corner", "IP harn conn n/s". The notes say what was fixed. They rarely say which station needs to hear about it, and a repeat can run for a shift before anyone connects the dots.
@@ -30,6 +32,14 @@ backtrace run my_repairs.csv --csv classified.csv
 ```
 
 The CSV needs columns `seq`, `shift`, `found_at`, `note` (a `timestamp` column is optional). `seq` is the build sequence or any whole-number unit counter.
+
+## Dashboard
+
+Add `--html dashboard.html` to any run to also write a self-contained dashboard page. It replays the log unit by unit, dropping each note into its station lane so repeat clusters stand out, then holds on the brief: notes traced, repeat defects, the station Pareto, match confidence, the review queue, and the one repeat to feed back now. Open it in any browser; it makes no network requests.
+
+```bash
+backtrace sample --html dashboard.html
+```
 
 ## Sample output
 

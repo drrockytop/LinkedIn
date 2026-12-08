@@ -126,3 +126,14 @@ def test_ai_parse_reply_validates_codes():
 def test_ai_parse_reply_rejects_garbage():
     with pytest.raises(ai.AIError):
         ai.parse_reply("no json here", [])
+
+
+def test_dashboard_is_self_contained_and_uses_real_numbers(tmp_path):
+    import re
+    out = tmp_path / "dash.html"
+    assert cli.main(["sample", "--html", str(out)]) == 0
+    page = out.read_text(encoding="utf-8")
+    assert '"notes":80' in page and '"assigned":71' in page
+    assert '"active":true' in page and '"st":"C3"' in page
+    assert re.findall(r'(?:src|href)=["\']https?://', page) == []
+    assert "Synthetic sample data" in page and "Advisory only" in page

@@ -24,6 +24,7 @@ def main(argv=None):
         sp.add_argument("--ai", action="store_true",
                         help="ask Claude to place review-queue notes (needs ANTHROPIC_API_KEY)")
         sp.add_argument("--csv", metavar="OUT", help="write every classified note to a CSV")
+        sp.add_argument("--html", metavar="OUT", help="write a self-contained dashboard page")
     args = p.parse_args(argv)
 
     path = sample_path() if args.cmd == "sample" else args.log
@@ -43,6 +44,12 @@ def main(argv=None):
     if args.csv:
         report.write_csv(rows, args.csv)
         print("\nWrote %s" % args.csv)
+    if args.html:
+        from . import dashboard
+        cmd = "backtrace %s --html %s" % ("sample" if args.cmd == "sample" else "run " + path, args.html)
+        with open(args.html, "w", encoding="utf-8") as f:
+            f.write(dashboard.render_html(rows, title, cmd))
+        print("\nWrote %s" % args.html)
     return 0
 
 
