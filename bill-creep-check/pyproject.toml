@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bill-creep-check"
+version = "0.1.0"
+description = "Find recurring charges in a bank CSV export that quietly went up."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Matt Alberts"}]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest==8.3.3"]
+
+[project.scripts]
+bill-creep = "billcreep.cli:main"
+
+[tool.setuptools]
+packages = ["billcreep"]
+
+[tool.setuptools.package-data]
+billcreep = ["sample_data/*.csv"]
