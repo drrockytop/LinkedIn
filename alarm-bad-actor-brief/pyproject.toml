@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alarm-bad-actor-brief"
+version = "0.2.0"
+description = "Find the few alarms making most of the console noise. Advisory only."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Matt Alberts" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.4"]
+
+[project.scripts]
+alarm-brief = "alarmbrief.cli:main"
+
+[tool.setuptools]
+packages = ["alarmbrief"]
+
+[tool.setuptools.package-data]
+alarmbrief = ["sample_journal.csv"]

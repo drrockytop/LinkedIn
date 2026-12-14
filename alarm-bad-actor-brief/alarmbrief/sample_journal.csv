@@ -1,0 +1,1430 @@
+# SYNTHETIC SAMPLE DATA: invented crude unit console journal, seeded, for demonstration only
+timestamp,tag,state,priority,description
+2027-03-01 00:01:33,FI-1201,ALM,Low,Crude charge flow low
+2027-03-01 00:01:40,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-01 00:05:22,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-01 00:07:48,FI-1201,RTN,Low,Crude charge flow low
+2027-03-01 00:30:31,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 00:30:36,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-01 00:36:56,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 00:36:59,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-01 00:38:38,PI-2210,ALM,Low,Desalter pressure low
+2027-03-01 00:50:48,FI-1201,ALM,Low,Crude charge flow low
+2027-03-01 00:50:54,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-01 00:53:54,FI-1201,RTN,Low,Crude charge flow low
+2027-03-01 00:54:03,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-01 01:00:21,FI-1201,ALM,Low,Crude charge flow low
+2027-03-01 01:00:25,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-01 01:02:01,FI-1201,RTN,Low,Crude charge flow low
+2027-03-01 01:04:58,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-01 01:08:12,FI-1201,ALM,Low,Crude charge flow low
+2027-03-01 01:08:19,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-01 01:09:37,FI-1201,RTN,Low,Crude charge flow low
+2027-03-01 01:10:06,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-01 01:21:00,FI-1201,ALM,Low,Crude charge flow low
+2027-03-01 01:21:08,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-01 01:23:04,FI-1201,RTN,Low,Crude charge flow low
+2027-03-01 01:25:38,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-01 01:28:56,PI-2210,RTN,Low,Desalter pressure low
+2027-03-01 01:42:16,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 01:42:22,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-01 02:23:13,VI-7002,ALM,High,Pump P-701 vibration high
+2027-03-01 02:41:12,VI-7002,RTN,High,Pump P-701 vibration high
+2027-03-01 03:32:30,TI-1105,ALM,Low,Atm column top temp high
+2027-03-01 03:37:23,TI-1105,RTN,Low,Atm column top temp high
+2027-03-01 03:49:08,TI-3301,ALM,Low,Heater pass 1 outlet temp high
+2027-03-01 03:49:58,PI-5020,ALM,Low,Fuel gas header pressure low
+2027-03-01 04:00:43,TI-3301,RTN,Low,Heater pass 1 outlet temp high
+2027-03-01 04:29:07,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 04:29:11,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-01 04:35:25,PI-5020,RTN,Low,Fuel gas header pressure low
+2027-03-01 05:40:23,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 05:40:28,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 05:40:34,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 05:40:36,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 05:40:39,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 05:40:42,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 05:40:48,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 05:40:53,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 06:48:43,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 06:48:49,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-01 07:23:04,TI-1105,ALM,Low,Atm column top temp high
+2027-03-01 07:43:11,LI-2220,ALM,Low,Desalter interface high
+2027-03-01 08:00:35,LI-2220,RTN,Low,Desalter interface high
+2027-03-01 08:05:22,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 08:05:29,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-01 08:07:11,TI-1105,RTN,Low,Atm column top temp high
+2027-03-01 08:47:39,TI-3301,ALM,Low,Heater pass 1 outlet temp high
+2027-03-01 08:50:53,TI-3301,ALM,Low,Heater pass 1 outlet temp high
+2027-03-01 08:52:11,FI-5010,ALM,Medium,Fuel gas flow low
+2027-03-01 08:56:22,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 08:56:24,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-01 08:58:08,FI-1201,ALM,Low,Crude charge flow low
+2027-03-01 08:58:12,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-01 09:00:51,FI-1201,RTN,Low,Crude charge flow low
+2027-03-01 09:02:31,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-01 09:11:27,PI-2210,ALM,Low,Desalter pressure low
+2027-03-01 09:19:26,PI-2210,RTN,Low,Desalter pressure low
+2027-03-01 09:27:21,TI-3301,RTN,Low,Heater pass 1 outlet temp high
+2027-03-01 09:28:29,TI-3301,RTN,Low,Heater pass 1 outlet temp high
+2027-03-01 09:31:39,FI-5010,RTN,Medium,Fuel gas flow low
+2027-03-01 11:03:56,PI-5020,ALM,Low,Fuel gas header pressure low
+2027-03-01 11:04:59,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 11:05:02,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 11:05:03,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 11:05:09,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 11:05:14,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 11:05:17,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 11:27:24,PI-5020,RTN,Low,Fuel gas header pressure low
+2027-03-01 11:37:04,LI-2220,ALM,Low,Desalter interface high
+2027-03-01 11:47:13,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 11:47:15,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-01 12:16:37,LI-2220,RTN,Low,Desalter interface high
+2027-03-01 13:28:47,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 13:28:49,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-01 13:52:41,TI-4120,ALM,Low,Exchanger E-412 outlet temp high
+2027-03-01 14:13:28,PI-1110,ALM,Low,Column pressure high
+2027-03-01 14:27:34,FI-1201,ALM,Low,Crude charge flow low
+2027-03-01 14:27:36,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-01 14:30:52,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-01 14:32:21,FI-1201,RTN,Low,Crude charge flow low
+2027-03-01 14:40:38,PI-2210,ALM,Low,Desalter pressure low
+2027-03-01 14:47:04,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 14:47:07,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 14:47:08,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 14:47:12,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 14:47:18,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 14:47:23,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 14:47:27,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 14:47:30,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 14:52:13,TI-4120,RTN,Low,Exchanger E-412 outlet temp high
+2027-03-01 14:54:30,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 14:54:35,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-01 14:59:47,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 14:59:53,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-01 15:02:22,PI-2210,RTN,Low,Desalter pressure low
+2027-03-01 15:10:35,PI-1110,ALM,Low,Column pressure high
+2027-03-01 15:11:43,PI-1110,RTN,Low,Column pressure high
+2027-03-01 15:46:20,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 15:46:25,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-01 15:53:48,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 15:53:50,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-01 16:09:35,PI-1110,RTN,Low,Column pressure high
+2027-03-01 17:09:39,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 17:09:41,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-01 17:20:45,TI-1105,ALM,Low,Atm column top temp high
+2027-03-01 17:48:41,FI-1201,ALM,Low,Crude charge flow low
+2027-03-01 17:48:44,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-01 17:49:52,FI-1201,RTN,Low,Crude charge flow low
+2027-03-01 17:53:50,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-01 18:02:49,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 18:02:54,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 18:03:00,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 18:03:04,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 18:03:08,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 18:03:11,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 18:03:14,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 18:03:16,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 18:03:22,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 18:03:27,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 18:03:31,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 18:03:36,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 18:04:13,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 18:04:15,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-01 18:07:28,TI-1105,RTN,Low,Atm column top temp high
+2027-03-01 19:22:34,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 19:22:38,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-01 19:37:15,TI-3301,ALM,Low,Heater pass 1 outlet temp high
+2027-03-01 19:40:09,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 19:40:15,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-01 19:45:19,TI-3301,RTN,Low,Heater pass 1 outlet temp high
+2027-03-01 19:57:45,TI-1105,ALM,Low,Atm column top temp high
+2027-03-01 20:21:42,TI-1105,RTN,Low,Atm column top temp high
+2027-03-01 21:08:29,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 21:08:31,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 21:08:35,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 21:08:41,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 21:08:42,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 21:08:47,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 21:08:54,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 21:08:57,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 21:08:58,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 21:09:01,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 21:09:06,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 21:09:09,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 21:17:13,LI-1120,ALM,Medium,Reflux drum level high
+2027-03-01 21:51:17,LI-1120,RTN,Medium,Reflux drum level high
+2027-03-01 22:44:07,AI-6001,ALM,Medium,Flue gas O2 low
+2027-03-01 23:12:35,AI-6001,RTN,Medium,Flue gas O2 low
+2027-03-01 23:19:13,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 23:19:17,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 23:19:18,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 23:19:24,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 23:19:26,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 23:19:32,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 23:19:34,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 23:19:39,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 23:19:43,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 23:19:47,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 23:19:50,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 23:19:54,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 23:44:24,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 23:44:27,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 23:44:33,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 23:44:38,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 23:44:38,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 23:44:43,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 23:44:46,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 23:44:51,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 23:44:55,LI-2104,ALM,Medium,Desalter water level high
+2027-03-01 23:44:59,LI-2104,RTN,Medium,Desalter water level high
+2027-03-01 23:57:48,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-01 23:57:50,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 01:04:40,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 01:04:43,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 01:27:22,LI-2220,ALM,Low,Desalter interface high
+2027-03-02 01:53:56,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 01:54:02,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 01:55:21,LI-2220,RTN,Low,Desalter interface high
+2027-03-02 02:46:11,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 02:46:14,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 02:46:18,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 02:46:21,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 02:46:23,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 02:46:28,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 02:46:29,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 02:46:34,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 02:58:22,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 02:58:24,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 03:12:00,PDI-4410,ALM,Medium,Filter F-441 dP high
+2027-03-02 03:34:59,VI-7002,ALM,High,Pump P-701 vibration high
+2027-03-02 03:55:11,VI-7002,RTN,High,Pump P-701 vibration high
+2027-03-02 04:14:50,FI-1201,ALM,Low,Crude charge flow low
+2027-03-02 04:14:55,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-02 04:17:08,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-02 04:19:14,FI-1201,RTN,Low,Crude charge flow low
+2027-03-02 04:23:31,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 04:23:34,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 04:27:52,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 04:27:54,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 05:45:16,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 05:45:20,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 05:45:26,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 05:45:29,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 05:45:31,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 05:45:34,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 05:45:36,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 05:45:40,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 05:45:40,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 05:45:46,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 05:45:50,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 05:45:52,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 06:45:34,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 06:45:36,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 06:52:28,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 06:52:35,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 07:25:21,LI-2220,ALM,Low,Desalter interface high
+2027-03-02 08:02:30,LI-2220,RTN,Low,Desalter interface high
+2027-03-02 08:31:06,VI-7002,ALM,High,Pump P-701 vibration high
+2027-03-02 08:32:35,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 08:32:37,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 08:45:29,LI-2220,ALM,Low,Desalter interface high
+2027-03-02 08:54:27,VI-7002,RTN,High,Pump P-701 vibration high
+2027-03-02 09:04:12,FI-5010,ALM,Medium,Fuel gas flow low
+2027-03-02 09:08:11,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 09:08:15,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 09:08:21,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 09:08:25,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 09:08:26,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 09:08:31,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 09:08:33,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 09:08:38,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 09:14:20,LI-2220,RTN,Low,Desalter interface high
+2027-03-02 09:14:37,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 09:14:40,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 09:16:33,FI-5010,ALM,Medium,Fuel gas flow low
+2027-03-02 09:37:51,FI-5010,RTN,Medium,Fuel gas flow low
+2027-03-02 09:55:35,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 09:55:38,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 09:55:46,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 09:55:51,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 09:55:58,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 09:56:02,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 09:56:03,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 09:56:07,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 09:56:11,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 09:56:17,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 09:56:19,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 09:56:22,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 10:02:39,FI-5010,RTN,Medium,Fuel gas flow low
+2027-03-02 10:23:15,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 10:23:18,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 10:49:45,TI-1105,ALM,Low,Atm column top temp high
+2027-03-02 10:57:47,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 10:57:50,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 11:05:00,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 11:05:05,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 11:20:15,TI-1105,RTN,Low,Atm column top temp high
+2027-03-02 12:20:41,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 12:20:43,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 12:40:13,FI-1201,ALM,Low,Crude charge flow low
+2027-03-02 12:40:15,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-02 12:42:34,FI-1201,RTN,Low,Crude charge flow low
+2027-03-02 12:45:51,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-02 13:15:37,TI-3301,ALM,Low,Heater pass 1 outlet temp high
+2027-03-02 13:32:18,TI-1105,ALM,Low,Atm column top temp high
+2027-03-02 13:46:21,PI-5020,ALM,Low,Fuel gas header pressure low
+2027-03-02 13:56:11,TI-1105,RTN,Low,Atm column top temp high
+2027-03-02 13:59:33,TI-3301,RTN,Low,Heater pass 1 outlet temp high
+2027-03-02 14:00:27,VI-7002,ALM,High,Pump P-701 vibration high
+2027-03-02 14:04:30,PI-5020,RTN,Low,Fuel gas header pressure low
+2027-03-02 14:07:16,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 14:07:19,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 14:24:40,VI-7002,RTN,High,Pump P-701 vibration high
+2027-03-02 14:35:44,LI-1120,ALM,Medium,Reflux drum level high
+2027-03-02 14:52:40,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 14:52:44,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 14:55:20,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 14:55:24,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 14:55:28,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 14:55:34,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 14:55:38,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 14:55:40,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 14:55:43,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 14:55:49,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 14:55:51,LI-2104,ALM,Medium,Desalter water level high
+2027-03-02 14:55:56,LI-2104,RTN,Medium,Desalter water level high
+2027-03-02 15:35:24,LI-1120,RTN,Medium,Reflux drum level high
+2027-03-02 16:27:16,PI-2210,ALM,Low,Desalter pressure low
+2027-03-02 17:02:05,PI-2210,RTN,Low,Desalter pressure low
+2027-03-02 17:02:46,TI-1105,ALM,Low,Atm column top temp high
+2027-03-02 17:10:16,TI-1105,RTN,Low,Atm column top temp high
+2027-03-02 17:49:09,PI-5020,ALM,Low,Fuel gas header pressure low
+2027-03-02 17:59:56,LI-2220,ALM,Low,Desalter interface high
+2027-03-02 18:05:54,PI-5020,RTN,Low,Fuel gas header pressure low
+2027-03-02 18:12:12,LI-2220,RTN,Low,Desalter interface high
+2027-03-02 19:12:57,LI-2220,ALM,Low,Desalter interface high
+2027-03-02 19:26:19,LI-2220,RTN,Low,Desalter interface high
+2027-03-02 20:38:48,AI-6001,ALM,Medium,Flue gas O2 low
+2027-03-02 20:42:07,AI-6001,ALM,Medium,Flue gas O2 low
+2027-03-02 20:46:51,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 20:46:55,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 20:53:10,PI-2210,ALM,Low,Desalter pressure low
+2027-03-02 21:05:32,AI-6001,RTN,Medium,Flue gas O2 low
+2027-03-02 21:07:08,AI-6001,RTN,Medium,Flue gas O2 low
+2027-03-02 21:08:16,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 21:08:22,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 21:25:27,PI-2210,RTN,Low,Desalter pressure low
+2027-03-02 22:03:44,FI-1201,ALM,Low,Crude charge flow low
+2027-03-02 22:03:49,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-02 22:08:13,FI-1201,RTN,Low,Crude charge flow low
+2027-03-02 22:09:49,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-02 22:10:48,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 22:10:53,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-02 23:24:59,PI-2210,ALM,Low,Desalter pressure low
+2027-03-02 23:47:28,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-02 23:47:30,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 00:04:51,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 00:04:54,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 00:09:07,PI-2210,RTN,Low,Desalter pressure low
+2027-03-03 01:53:23,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 01:53:27,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 01:53:29,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 01:53:33,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 01:53:34,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 01:53:37,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 01:53:41,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 01:53:44,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 01:53:51,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 01:53:55,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 01:57:38,PI-5020,ALM,Low,Fuel gas header pressure low
+2027-03-03 02:00:19,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 02:00:21,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 02:00:31,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 02:00:35,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 02:00:38,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 02:00:41,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 02:00:44,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 02:00:49,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 02:00:51,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 02:00:54,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 02:56:56,PI-5020,RTN,Low,Fuel gas header pressure low
+2027-03-03 03:44:55,FI-1201,ALM,Low,Crude charge flow low
+2027-03-03 03:45:01,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-03 03:45:25,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 03:45:28,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 03:47:11,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-03 03:50:11,FI-1201,RTN,Low,Crude charge flow low
+2027-03-03 04:22:09,LI-2220,ALM,Low,Desalter interface high
+2027-03-03 04:31:34,LI-2220,RTN,Low,Desalter interface high
+2027-03-03 05:10:22,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 05:10:28,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 05:19:24,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 05:19:29,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 05:24:48,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 05:24:50,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 05:27:13,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 05:27:15,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 06:02:58,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 06:03:04,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 06:25:26,AI-6001,ALM,Medium,Flue gas O2 low
+2027-03-03 06:45:41,LI-1120,ALM,Medium,Reflux drum level high
+2027-03-03 06:50:29,AI-6001,RTN,Medium,Flue gas O2 low
+2027-03-03 07:05:13,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 07:05:15,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 07:40:53,LI-1120,RTN,Medium,Reflux drum level high
+2027-03-03 07:54:29,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 07:54:34,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 08:01:21,PI-1110,ALM,Low,Column pressure high
+2027-03-03 08:07:49,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 08:07:54,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 08:24:24,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 08:24:26,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 08:24:53,PI-1110,RTN,Low,Column pressure high
+2027-03-03 08:57:28,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 08:57:32,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 09:00:44,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 09:00:50,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 09:00:53,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 09:00:57,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 09:00:59,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 09:01:04,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 09:01:10,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 09:01:13,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 09:01:22,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 09:01:26,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 09:01:29,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 09:01:32,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 09:04:06,LI-1120,ALM,Medium,Reflux drum level high
+2027-03-03 09:10:25,LI-1120,ALM,Medium,Reflux drum level high
+2027-03-03 09:13:40,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 09:13:42,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 09:13:45,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 09:13:47,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 09:13:50,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 09:13:53,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 09:17:28,LI-1120,RTN,Medium,Reflux drum level high
+2027-03-03 09:28:19,PI-5020,ALM,Low,Fuel gas header pressure low
+2027-03-03 09:29:42,LI-1120,RTN,Medium,Reflux drum level high
+2027-03-03 09:36:59,LI-2220,ALM,Low,Desalter interface high
+2027-03-03 09:40:00,LAL-5502,ALM,High,Slop drum level low
+2027-03-03 09:40:40,PI-5020,RTN,Low,Fuel gas header pressure low
+2027-03-03 10:14:41,FI-1201,ALM,Low,Crude charge flow low
+2027-03-03 10:14:48,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-03 10:15:11,LI-2220,RTN,Low,Desalter interface high
+2027-03-03 10:15:58,FI-1201,RTN,Low,Crude charge flow low
+2027-03-03 10:17:48,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-03 11:41:04,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 11:41:08,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 12:03:52,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 12:03:56,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 12:52:52,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 12:52:56,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 13:32:10,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 13:32:13,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 13:32:17,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 13:32:20,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 13:32:26,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 13:32:30,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 13:32:35,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 13:32:39,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 13:51:02,FI-1201,ALM,Low,Crude charge flow low
+2027-03-03 13:51:05,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-03 13:52:46,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-03 13:54:12,FI-1201,RTN,Low,Crude charge flow low
+2027-03-03 13:54:32,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 13:54:35,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 13:54:37,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 13:54:43,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 13:54:43,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 13:54:48,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 14:36:10,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 14:36:13,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 15:18:19,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 15:18:23,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 15:21:13,LI-2220,ALM,Low,Desalter interface high
+2027-03-03 15:47:04,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 15:47:08,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 15:50:58,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 15:51:03,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 15:51:03,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 15:51:07,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 15:51:07,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 15:51:10,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 15:51:15,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 15:51:18,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 15:51:19,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 15:51:23,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 15:51:27,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 15:51:29,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 15:54:09,LI-2220,RTN,Low,Desalter interface high
+2027-03-03 15:54:52,AI-6001,ALM,Medium,Flue gas O2 low
+2027-03-03 15:56:06,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 15:56:07,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 16:33:45,AI-6001,RTN,Medium,Flue gas O2 low
+2027-03-03 16:51:52,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 16:51:56,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 16:55:51,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 16:55:55,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 17:08:35,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 17:08:40,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 17:33:03,TI-1105,ALM,Low,Atm column top temp high
+2027-03-03 18:00:31,TI-1105,RTN,Low,Atm column top temp high
+2027-03-03 18:41:41,VI-7002,ALM,High,Pump P-701 vibration high
+2027-03-03 19:02:32,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 19:02:37,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 19:27:19,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 19:27:22,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 19:40:40,VI-7002,RTN,High,Pump P-701 vibration high
+2027-03-03 20:13:14,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 20:13:18,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 20:36:13,PI-5020,ALM,Low,Fuel gas header pressure low
+2027-03-03 20:50:57,PI-5020,RTN,Low,Fuel gas header pressure low
+2027-03-03 21:06:47,PI-2210,ALM,Low,Desalter pressure low
+2027-03-03 21:12:56,PI-2210,RTN,Low,Desalter pressure low
+2027-03-03 21:21:53,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 21:21:58,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 21:38:57,LI-1120,ALM,Medium,Reflux drum level high
+2027-03-03 21:43:48,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 21:43:50,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 21:58:39,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 21:58:42,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 22:18:56,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 22:19:01,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 22:25:14,LI-1120,RTN,Medium,Reflux drum level high
+2027-03-03 22:25:43,PI-5020,ALM,Low,Fuel gas header pressure low
+2027-03-03 22:31:40,PI-5020,RTN,Low,Fuel gas header pressure low
+2027-03-03 22:32:54,FI-1201,ALM,Low,Crude charge flow low
+2027-03-03 22:35:23,FI-1201,RTN,Low,Crude charge flow low
+2027-03-03 22:36:01,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 22:36:06,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 22:36:09,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 22:36:11,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 22:36:13,LI-2104,ALM,Medium,Desalter water level high
+2027-03-03 22:36:16,LI-2104,RTN,Medium,Desalter water level high
+2027-03-03 23:00:12,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 23:00:15,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 23:01:26,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 23:01:31,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 23:53:40,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 23:53:46,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-03 23:55:11,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-03 23:55:16,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 01:36:03,TI-4120,ALM,Low,Exchanger E-412 outlet temp high
+2027-03-04 02:06:19,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 02:06:21,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 02:08:33,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 02:08:38,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 02:10:44,FI-1201,ALM,Low,Crude charge flow low
+2027-03-04 02:10:49,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-04 02:12:06,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-04 02:15:11,FI-1201,RTN,Low,Crude charge flow low
+2027-03-04 02:18:13,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 02:18:20,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 02:27:47,TI-4120,RTN,Low,Exchanger E-412 outlet temp high
+2027-03-04 02:39:04,FI-1201,ALM,Low,Crude charge flow low
+2027-03-04 02:39:10,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-04 02:43:07,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-04 02:43:56,FI-1201,RTN,Low,Crude charge flow low
+2027-03-04 02:58:05,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 02:58:10,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 02:58:13,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 02:58:19,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 02:58:21,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 02:58:26,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 03:20:31,LI-2220,ALM,Low,Desalter interface high
+2027-03-04 03:31:00,TI-1105,ALM,Low,Atm column top temp high
+2027-03-04 03:44:13,TI-1105,RTN,Low,Atm column top temp high
+2027-03-04 04:02:05,LI-2220,RTN,Low,Desalter interface high
+2027-03-04 04:08:52,TI-1105,ALM,Low,Atm column top temp high
+2027-03-04 04:18:17,TI-1105,RTN,Low,Atm column top temp high
+2027-03-04 04:34:22,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 04:34:28,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 04:47:11,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 04:47:15,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 04:47:16,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 04:47:20,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 04:47:21,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 04:47:24,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 04:48:23,FI-1310,ALM,Low,Stripping steam flow low
+2027-03-04 05:12:13,FI-1201,ALM,Low,Crude charge flow low
+2027-03-04 05:12:17,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-04 05:15:23,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-04 05:16:45,FI-1201,RTN,Low,Crude charge flow low
+2027-03-04 05:19:02,FI-1310,RTN,Low,Stripping steam flow low
+2027-03-04 06:41:50,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 06:41:52,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 06:41:59,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 06:42:03,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 06:42:08,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 06:42:13,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 06:42:19,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 06:42:22,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 07:05:41,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 07:05:46,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 07:11:57,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 07:12:00,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 07:34:05,LI-2220,ALM,Low,Desalter interface high
+2027-03-04 07:44:06,LI-2220,RTN,Low,Desalter interface high
+2027-03-04 07:59:22,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 07:59:27,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 08:46:03,AI-6001,ALM,Medium,Flue gas O2 low
+2027-03-04 08:49:01,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 08:49:05,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 09:10:36,AI-6001,RTN,Medium,Flue gas O2 low
+2027-03-04 09:16:03,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 09:16:06,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 09:16:11,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 09:16:15,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 09:16:23,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 09:16:27,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 09:47:23,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 09:47:27,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 09:59:48,FI-5010,ALM,Medium,Fuel gas flow low
+2027-03-04 10:06:52,AI-6001,ALM,Medium,Flue gas O2 low
+2027-03-04 10:15:52,LI-2220,ALM,Low,Desalter interface high
+2027-03-04 10:23:22,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 10:23:25,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 10:23:27,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 10:23:29,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 10:23:39,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 10:23:44,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 10:23:47,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 10:23:50,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 10:23:55,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 10:24:00,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 10:24:03,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 10:24:08,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 10:26:51,AI-6001,RTN,Medium,Flue gas O2 low
+2027-03-04 10:30:04,LI-2220,RTN,Low,Desalter interface high
+2027-03-04 10:34:15,FI-5010,RTN,Medium,Fuel gas flow low
+2027-03-04 10:36:14,TI-1105,ALM,Low,Atm column top temp high
+2027-03-04 10:40:42,TI-1105,RTN,Low,Atm column top temp high
+2027-03-04 11:20:03,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 11:20:09,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 13:22:59,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 13:23:05,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 13:54:48,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 13:54:54,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 14:14:15,FI-1201,ALM,Low,Crude charge flow low
+2027-03-04 14:14:17,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-04 14:15:35,FI-1201,RTN,Low,Crude charge flow low
+2027-03-04 14:19:36,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-04 15:00:35,PI-2210,ALM,Low,Desalter pressure low
+2027-03-04 15:07:24,PI-2210,RTN,Low,Desalter pressure low
+2027-03-04 15:24:16,TI-4120,ALM,Low,Exchanger E-412 outlet temp high
+2027-03-04 15:30:04,VI-7002,ALM,High,Pump P-701 vibration high
+2027-03-04 15:46:42,VI-7002,RTN,High,Pump P-701 vibration high
+2027-03-04 16:06:58,FI-1201,ALM,Low,Crude charge flow low
+2027-03-04 16:07:06,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-04 16:10:02,TI-4120,RTN,Low,Exchanger E-412 outlet temp high
+2027-03-04 16:12:35,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-04 16:13:20,FI-1201,RTN,Low,Crude charge flow low
+2027-03-04 16:29:25,PI-5020,ALM,Low,Fuel gas header pressure low
+2027-03-04 16:52:30,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 16:52:36,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 17:17:58,TI-1105,ALM,Low,Atm column top temp high
+2027-03-04 17:20:28,PI-5020,RTN,Low,Fuel gas header pressure low
+2027-03-04 17:24:09,TI-1105,RTN,Low,Atm column top temp high
+2027-03-04 18:24:14,VI-7002,ALM,High,Pump P-701 vibration high
+2027-03-04 18:28:22,VI-7002,RTN,High,Pump P-701 vibration high
+2027-03-04 19:07:37,FI-1201,ALM,Low,Crude charge flow low
+2027-03-04 19:07:39,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-04 19:09:35,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 19:09:39,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 19:09:52,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-04 19:11:17,FI-1201,RTN,Low,Crude charge flow low
+2027-03-04 19:45:45,TI-3301,ALM,Low,Heater pass 1 outlet temp high
+2027-03-04 19:52:35,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 19:52:42,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 20:29:51,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 20:29:57,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 20:33:27,TI-1105,ALM,Low,Atm column top temp high
+2027-03-04 20:36:57,TI-3301,RTN,Low,Heater pass 1 outlet temp high
+2027-03-04 20:41:12,PI-2210,ALM,Low,Desalter pressure low
+2027-03-04 20:42:42,PI-5020,ALM,Low,Fuel gas header pressure low
+2027-03-04 21:04:04,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 21:04:09,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 21:04:15,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 21:04:19,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 21:04:25,LI-2104,ALM,Medium,Desalter water level high
+2027-03-04 21:04:28,LI-2104,RTN,Medium,Desalter water level high
+2027-03-04 21:10:23,PI-5020,RTN,Low,Fuel gas header pressure low
+2027-03-04 21:14:53,TI-1105,RTN,Low,Atm column top temp high
+2027-03-04 21:16:13,PI-2210,RTN,Low,Desalter pressure low
+2027-03-04 21:21:23,LI-2220,ALM,Low,Desalter interface high
+2027-03-04 21:27:58,LI-2220,RTN,Low,Desalter interface high
+2027-03-04 21:48:03,FI-1201,ALM,Low,Crude charge flow low
+2027-03-04 21:48:11,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-04 21:49:25,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-04 21:54:23,FI-1201,RTN,Low,Crude charge flow low
+2027-03-04 21:55:52,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 21:55:58,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 22:16:32,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-04 22:16:35,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-04 22:26:39,FI-1201,ALM,Low,Crude charge flow low
+2027-03-04 22:26:42,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-04 22:31:24,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-04 22:33:14,FI-1201,RTN,Low,Crude charge flow low
+2027-03-05 00:09:11,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 00:09:16,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 00:43:44,VI-7002,ALM,High,Pump P-701 vibration high
+2027-03-05 00:54:29,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 00:54:33,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 00:54:41,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 00:54:45,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 00:54:50,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 00:54:54,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 00:55:02,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 00:55:06,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 00:55:11,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 00:55:15,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 00:55:17,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 00:55:19,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 01:20:39,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 01:20:41,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 01:37:03,VI-7002,RTN,High,Pump P-701 vibration high
+2027-03-05 01:47:23,AI-6001,ALM,Medium,Flue gas O2 low
+2027-03-05 02:05:45,FI-1201,ALM,Low,Crude charge flow low
+2027-03-05 02:08:13,FI-1201,RTN,Low,Crude charge flow low
+2027-03-05 02:13:39,AI-6001,RTN,Medium,Flue gas O2 low
+2027-03-05 02:21:29,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 02:21:33,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 03:03:44,TI-1105,ALM,Low,Atm column top temp high
+2027-03-05 03:03:51,PI-1110,ALM,Low,Column pressure high
+2027-03-05 03:13:34,PI-1110,RTN,Low,Column pressure high
+2027-03-05 03:17:04,VI-7002,ALM,High,Pump P-701 vibration high
+2027-03-05 03:21:10,VI-7002,RTN,High,Pump P-701 vibration high
+2027-03-05 03:27:33,TI-1105,RTN,Low,Atm column top temp high
+2027-03-05 03:34:51,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 03:34:53,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 03:34:56,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 03:35:01,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 03:35:04,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 03:35:08,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 03:35:12,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 03:35:14,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 03:35:21,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 03:35:25,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 03:35:31,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 03:35:35,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 03:35:41,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 03:35:47,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 03:35:47,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 03:35:50,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 03:45:30,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 03:45:34,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 03:45:42,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 03:45:45,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 03:45:51,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 03:45:56,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 03:45:57,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 03:46:03,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 03:46:03,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 03:46:08,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 03:46:14,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 03:46:16,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 03:48:09,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 03:48:16,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 04:48:43,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 04:48:47,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 04:51:33,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 04:51:35,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 04:51:38,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 04:51:43,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 04:51:43,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 04:51:48,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 04:51:48,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 04:51:50,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 04:51:55,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 04:51:59,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 04:51:59,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 04:52:05,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 04:56:37,FI-1310,ALM,Low,Stripping steam flow low
+2027-03-05 05:37:01,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 05:37:03,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 05:37:12,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 05:37:18,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 05:37:18,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 05:37:23,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 05:38:06,FI-1310,RTN,Low,Stripping steam flow low
+2027-03-05 06:01:14,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 06:01:19,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 06:01:21,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 06:01:25,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 06:01:26,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 06:01:30,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 06:01:30,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 06:01:35,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 08:39:55,PI-2210,ALM,Low,Desalter pressure low
+2027-03-05 08:42:50,TI-1105,ALM,Low,Atm column top temp high
+2027-03-05 09:09:46,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 09:09:52,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 09:15:38,TI-1105,RTN,Low,Atm column top temp high
+2027-03-05 09:23:52,PI-2210,RTN,Low,Desalter pressure low
+2027-03-05 10:30:47,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 10:30:51,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 10:48:24,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 10:48:28,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 11:01:48,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 11:01:51,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 11:26:32,AI-6001,ALM,Medium,Flue gas O2 low
+2027-03-05 11:31:10,FI-1201,ALM,Low,Crude charge flow low
+2027-03-05 11:31:17,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-05 11:32:44,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-05 11:33:38,FI-1201,RTN,Low,Crude charge flow low
+2027-03-05 11:41:36,AI-6001,RTN,Medium,Flue gas O2 low
+2027-03-05 11:55:08,TI-3301,ALM,Low,Heater pass 1 outlet temp high
+2027-03-05 12:09:19,TI-3301,RTN,Low,Heater pass 1 outlet temp high
+2027-03-05 12:28:48,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 12:28:53,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 12:28:53,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 12:28:55,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 12:29:01,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 12:29:06,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 12:36:19,PI-2210,ALM,Low,Desalter pressure low
+2027-03-05 13:04:18,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 13:04:21,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 13:04:24,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 13:04:28,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 13:04:34,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 13:04:37,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 13:05:54,PI-5020,ALM,Low,Fuel gas header pressure low
+2027-03-05 13:11:08,PI-2210,RTN,Low,Desalter pressure low
+2027-03-05 13:51:29,PI-5020,RTN,Low,Fuel gas header pressure low
+2027-03-05 14:02:03,XA-8001,ALM,High,Compressor K-801 trip
+2027-03-05 14:02:26,PI-8010,ALM,High,K-801 suction pressure high
+2027-03-05 14:02:34,XA-8001,RTN,High,Compressor K-801 trip
+2027-03-05 14:02:49,PI-8010,RTN,High,K-801 suction pressure high
+2027-03-05 14:02:50,PI-8020,ALM,Medium,K-801 discharge pressure low
+2027-03-05 14:03:14,TI-8030,ALM,Low,K-801 discharge temp low
+2027-03-05 14:03:40,FI-8040,ALM,Medium,Off-gas flow low
+2027-03-05 14:04:02,PI-8020,RTN,Medium,K-801 discharge pressure low
+2027-03-05 14:04:04,PI-8050,ALM,Medium,Flare header pressure high
+2027-03-05 14:04:09,FI-8040,RTN,Medium,Off-gas flow low
+2027-03-05 14:04:15,TI-8030,RTN,Low,K-801 discharge temp low
+2027-03-05 14:04:25,XI-8060,ALM,Low,K-801 auxiliary signal 60
+2027-03-05 14:04:51,XI-8061,ALM,Low,K-801 auxiliary signal 61
+2027-03-05 14:05:12,PI-8050,RTN,Medium,Flare header pressure high
+2027-03-05 14:05:17,XI-8062,ALM,Low,K-801 auxiliary signal 62
+2027-03-05 14:05:26,XI-8061,RTN,Low,K-801 auxiliary signal 61
+2027-03-05 14:05:36,XI-8060,RTN,Low,K-801 auxiliary signal 60
+2027-03-05 14:05:37,XI-8063,ALM,Low,K-801 auxiliary signal 63
+2027-03-05 14:05:59,XI-8062,RTN,Low,K-801 auxiliary signal 62
+2027-03-05 14:06:03,XI-8064,ALM,Low,K-801 auxiliary signal 64
+2027-03-05 14:06:26,XI-8065,ALM,Low,K-801 auxiliary signal 65
+2027-03-05 14:06:52,XI-8066,ALM,Low,K-801 auxiliary signal 66
+2027-03-05 14:06:58,XI-8064,RTN,Low,K-801 auxiliary signal 64
+2027-03-05 14:07:02,XI-8063,RTN,Low,K-801 auxiliary signal 63
+2027-03-05 14:07:15,XI-8067,ALM,Low,K-801 auxiliary signal 67
+2027-03-05 14:07:36,XI-8066,RTN,Low,K-801 auxiliary signal 66
+2027-03-05 14:07:39,XI-8068,ALM,Low,K-801 auxiliary signal 68
+2027-03-05 14:07:53,XI-8065,RTN,Low,K-801 auxiliary signal 65
+2027-03-05 14:08:00,XI-8069,ALM,Low,K-801 auxiliary signal 69
+2027-03-05 14:08:20,XI-8068,RTN,Low,K-801 auxiliary signal 68
+2027-03-05 14:08:24,XI-8070,ALM,Low,K-801 auxiliary signal 70
+2027-03-05 14:08:24,XI-8067,RTN,Low,K-801 auxiliary signal 67
+2027-03-05 14:08:33,XI-8069,RTN,Low,K-801 auxiliary signal 69
+2027-03-05 14:08:50,XI-8071,ALM,Low,K-801 auxiliary signal 71
+2027-03-05 14:09:12,XI-8071,RTN,Low,K-801 auxiliary signal 71
+2027-03-05 14:09:13,XI-8072,ALM,Low,K-801 auxiliary signal 72
+2027-03-05 14:09:38,XI-8073,ALM,Low,K-801 auxiliary signal 73
+2027-03-05 14:09:40,XI-8070,RTN,Low,K-801 auxiliary signal 70
+2027-03-05 14:10:00,XI-8074,ALM,Low,K-801 auxiliary signal 74
+2027-03-05 14:10:23,XI-8072,RTN,Low,K-801 auxiliary signal 72
+2027-03-05 14:10:24,XI-8075,ALM,Low,K-801 auxiliary signal 75
+2027-03-05 14:10:50,XI-8076,ALM,Low,K-801 auxiliary signal 76
+2027-03-05 14:11:06,XI-8075,RTN,Low,K-801 auxiliary signal 75
+2027-03-05 14:11:07,XI-8073,RTN,Low,K-801 auxiliary signal 73
+2027-03-05 14:11:15,XI-8077,ALM,Low,K-801 auxiliary signal 77
+2027-03-05 14:11:17,XI-8074,RTN,Low,K-801 auxiliary signal 74
+2027-03-05 14:11:36,XI-8076,RTN,Low,K-801 auxiliary signal 76
+2027-03-05 14:11:37,XI-8078,ALM,Low,K-801 auxiliary signal 78
+2027-03-05 14:12:03,XA-8001,ALM,High,Compressor K-801 trip
+2027-03-05 14:12:19,XI-8078,RTN,Low,K-801 auxiliary signal 78
+2027-03-05 14:12:22,XI-8077,RTN,Low,K-801 auxiliary signal 77
+2027-03-05 14:12:26,PI-8010,ALM,High,K-801 suction pressure high
+2027-03-05 14:12:52,PI-8020,ALM,Medium,K-801 discharge pressure low
+2027-03-05 14:13:10,PI-8010,RTN,High,K-801 suction pressure high
+2027-03-05 14:13:14,TI-8030,ALM,Low,K-801 discharge temp low
+2027-03-05 14:13:19,XA-8001,RTN,High,Compressor K-801 trip
+2027-03-05 14:13:36,FI-8040,ALM,Medium,Off-gas flow low
+2027-03-05 14:13:57,FI-8040,RTN,Medium,Off-gas flow low
+2027-03-05 14:14:04,PI-8020,RTN,Medium,K-801 discharge pressure low
+2027-03-05 14:14:05,PI-8050,ALM,Medium,Flare header pressure high
+2027-03-05 14:14:20,TI-8030,RTN,Low,K-801 discharge temp low
+2027-03-05 14:14:28,XI-8060,ALM,Low,K-801 auxiliary signal 60
+2027-03-05 14:14:49,XI-8061,ALM,Low,K-801 auxiliary signal 61
+2027-03-05 14:15:04,PI-8050,RTN,Medium,Flare header pressure high
+2027-03-05 14:15:14,XI-8062,ALM,Low,K-801 auxiliary signal 62
+2027-03-05 14:15:41,XI-8063,ALM,Low,K-801 auxiliary signal 63
+2027-03-05 14:15:49,XI-8060,RTN,Low,K-801 auxiliary signal 60
+2027-03-05 14:15:49,XI-8062,RTN,Low,K-801 auxiliary signal 62
+2027-03-05 14:15:50,XI-8061,RTN,Low,K-801 auxiliary signal 61
+2027-03-05 14:16:01,XI-8064,ALM,Low,K-801 auxiliary signal 64
+2027-03-05 14:16:09,XI-8063,RTN,Low,K-801 auxiliary signal 63
+2027-03-05 14:16:29,XI-8065,ALM,Low,K-801 auxiliary signal 65
+2027-03-05 14:16:33,XI-8064,RTN,Low,K-801 auxiliary signal 64
+2027-03-05 14:16:48,XI-8066,ALM,Low,K-801 auxiliary signal 66
+2027-03-05 14:17:14,XI-8066,RTN,Low,K-801 auxiliary signal 66
+2027-03-05 14:17:17,XI-8067,ALM,Low,K-801 auxiliary signal 67
+2027-03-05 14:17:36,XI-8068,ALM,Low,K-801 auxiliary signal 68
+2027-03-05 14:17:50,XI-8065,RTN,Low,K-801 auxiliary signal 65
+2027-03-05 14:17:55,XI-8067,RTN,Low,K-801 auxiliary signal 67
+2027-03-05 14:18:01,XI-8069,ALM,Low,K-801 auxiliary signal 69
+2027-03-05 14:18:24,XI-8070,ALM,Low,K-801 auxiliary signal 70
+2027-03-05 14:18:41,XI-8068,RTN,Low,K-801 auxiliary signal 68
+2027-03-05 14:18:50,XI-8069,RTN,Low,K-801 auxiliary signal 69
+2027-03-05 14:18:51,XI-8071,ALM,Low,K-801 auxiliary signal 71
+2027-03-05 14:18:58,XI-8070,RTN,Low,K-801 auxiliary signal 70
+2027-03-05 14:19:13,XI-8072,ALM,Low,K-801 auxiliary signal 72
+2027-03-05 14:19:31,XI-8071,RTN,Low,K-801 auxiliary signal 71
+2027-03-05 14:19:38,XI-8073,ALM,Low,K-801 auxiliary signal 73
+2027-03-05 14:19:45,XI-8072,RTN,Low,K-801 auxiliary signal 72
+2027-03-05 14:20:03,XI-8074,ALM,Low,K-801 auxiliary signal 74
+2027-03-05 14:20:27,XI-8075,ALM,Low,K-801 auxiliary signal 75
+2027-03-05 14:20:29,XI-8074,RTN,Low,K-801 auxiliary signal 74
+2027-03-05 14:20:52,XI-8076,ALM,Low,K-801 auxiliary signal 76
+2027-03-05 14:21:05,XI-8073,RTN,Low,K-801 auxiliary signal 73
+2027-03-05 14:21:17,XI-8077,ALM,Low,K-801 auxiliary signal 77
+2027-03-05 14:21:45,XI-8075,RTN,Low,K-801 auxiliary signal 75
+2027-03-05 14:22:15,XI-8076,RTN,Low,K-801 auxiliary signal 76
+2027-03-05 14:22:32,XI-8077,RTN,Low,K-801 auxiliary signal 77
+2027-03-05 14:24:59,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 14:25:03,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 14:34:15,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 14:34:22,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 15:19:16,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 15:19:20,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 15:19:22,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 15:19:27,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 15:19:34,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 15:19:37,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 15:19:42,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 15:19:43,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 15:19:45,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 15:19:49,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 15:19:51,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 15:19:55,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 15:19:58,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 15:20:02,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 15:29:54,FI-1201,ALM,Low,Crude charge flow low
+2027-03-05 15:30:00,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-05 15:33:15,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-05 15:34:30,FI-1201,RTN,Low,Crude charge flow low
+2027-03-05 15:43:28,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 15:43:35,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 15:52:51,LI-1120,ALM,Medium,Reflux drum level high
+2027-03-05 16:00:44,FI-5010,ALM,Medium,Fuel gas flow low
+2027-03-05 16:07:27,LI-1120,RTN,Medium,Reflux drum level high
+2027-03-05 16:11:22,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 16:11:27,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 16:11:30,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 16:11:35,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 16:11:36,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 16:11:39,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 16:11:40,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 16:11:43,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 16:11:45,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 16:11:48,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 16:13:27,FI-5010,RTN,Medium,Fuel gas flow low
+2027-03-05 16:18:20,LI-2220,ALM,Low,Desalter interface high
+2027-03-05 16:22:07,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 16:22:12,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 16:34:03,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 16:34:06,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 16:45:33,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 16:45:38,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 16:45:42,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 16:45:48,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 16:49:17,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 16:49:23,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 16:49:24,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 16:49:28,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 16:49:28,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 16:49:32,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 16:49:40,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 16:49:45,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 16:49:51,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 16:49:54,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 16:49:57,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 16:50:03,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 17:00:32,LI-2220,RTN,Low,Desalter interface high
+2027-03-05 17:22:42,TI-3301,ALM,Low,Heater pass 1 outlet temp high
+2027-03-05 18:04:14,TI-3301,RTN,Low,Heater pass 1 outlet temp high
+2027-03-05 18:52:34,LI-2220,ALM,Low,Desalter interface high
+2027-03-05 19:08:35,PI-2210,ALM,Low,Desalter pressure low
+2027-03-05 19:19:50,LI-2220,RTN,Low,Desalter interface high
+2027-03-05 19:26:05,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 19:26:07,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 19:26:12,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 19:26:17,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 19:26:23,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 19:26:25,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 19:26:34,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 19:26:37,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 19:26:41,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 19:26:43,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 19:26:51,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 19:26:56,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 19:32:04,LI-1120,ALM,Medium,Reflux drum level high
+2027-03-05 19:36:32,PI-2210,RTN,Low,Desalter pressure low
+2027-03-05 19:41:31,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 19:41:37,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 20:03:28,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 20:03:31,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 20:08:56,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 20:08:59,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 20:10:40,TI-4120,ALM,Low,Exchanger E-412 outlet temp high
+2027-03-05 20:16:29,LI-1120,RTN,Medium,Reflux drum level high
+2027-03-05 20:17:39,TI-3301,ALM,Low,Heater pass 1 outlet temp high
+2027-03-05 20:17:40,TI-4120,RTN,Low,Exchanger E-412 outlet temp high
+2027-03-05 20:37:45,TI-3301,RTN,Low,Heater pass 1 outlet temp high
+2027-03-05 20:38:25,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 20:38:29,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 20:57:28,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 20:57:34,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 20:57:36,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 20:57:40,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 20:57:44,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 20:57:50,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 20:57:50,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 20:57:53,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 20:58:00,LI-2104,ALM,Medium,Desalter water level high
+2027-03-05 20:58:06,LI-2104,RTN,Medium,Desalter water level high
+2027-03-05 21:05:18,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 21:05:23,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 21:29:16,PI-5020,ALM,Low,Fuel gas header pressure low
+2027-03-05 21:38:15,PI-5020,RTN,Low,Fuel gas header pressure low
+2027-03-05 22:17:46,PI-2210,ALM,Low,Desalter pressure low
+2027-03-05 22:27:47,PI-1110,ALM,Low,Column pressure high
+2027-03-05 22:29:05,PI-2210,RTN,Low,Desalter pressure low
+2027-03-05 22:36:43,FI-1201,ALM,Low,Crude charge flow low
+2027-03-05 22:36:51,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-05 22:39:02,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-05 22:41:36,FI-1201,RTN,Low,Crude charge flow low
+2027-03-05 23:00:17,PI-1110,RTN,Low,Column pressure high
+2027-03-05 23:22:29,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 23:22:32,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 23:29:42,FI-1201,ALM,Low,Crude charge flow low
+2027-03-05 23:34:27,FI-1201,RTN,Low,Crude charge flow low
+2027-03-05 23:35:02,FI-1310,ALM,Low,Stripping steam flow low
+2027-03-05 23:54:21,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-05 23:54:23,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-05 23:59:23,FI-1310,RTN,Low,Stripping steam flow low
+2027-03-06 00:07:47,TI-4120,ALM,Low,Exchanger E-412 outlet temp high
+2027-03-06 00:39:18,TI-4120,RTN,Low,Exchanger E-412 outlet temp high
+2027-03-06 00:50:18,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 00:50:23,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 01:27:54,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 01:27:59,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 01:29:03,FI-5010,ALM,Medium,Fuel gas flow low
+2027-03-06 01:38:42,PI-1110,ALM,Low,Column pressure high
+2027-03-06 01:46:55,PI-1110,RTN,Low,Column pressure high
+2027-03-06 02:13:19,FI-5010,RTN,Medium,Fuel gas flow low
+2027-03-06 02:52:53,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 02:52:58,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 02:56:12,LI-2220,ALM,Low,Desalter interface high
+2027-03-06 03:05:01,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 03:05:05,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 03:08:23,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 03:08:26,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 03:22:44,LI-2220,RTN,Low,Desalter interface high
+2027-03-06 03:28:39,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 03:28:43,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 03:28:44,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 03:28:47,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 03:28:53,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 03:28:59,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 03:29:04,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 03:29:10,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 03:49:03,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 03:49:06,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 05:35:56,PI-1110,ALM,Low,Column pressure high
+2027-03-06 05:43:45,PI-1110,RTN,Low,Column pressure high
+2027-03-06 05:47:31,PI-5020,ALM,Low,Fuel gas header pressure low
+2027-03-06 06:02:46,FI-1201,ALM,Low,Crude charge flow low
+2027-03-06 06:02:50,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-06 06:04:19,FI-1201,RTN,Low,Crude charge flow low
+2027-03-06 06:05:14,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-06 06:06:21,FI-1201,ALM,Low,Crude charge flow low
+2027-03-06 06:06:24,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-06 06:09:24,FI-1201,RTN,Low,Crude charge flow low
+2027-03-06 06:11:44,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-06 06:21:04,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 06:21:08,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 06:28:11,PI-5020,RTN,Low,Fuel gas header pressure low
+2027-03-06 07:13:48,LI-2220,ALM,Low,Desalter interface high
+2027-03-06 07:24:02,FI-1310,ALM,Low,Stripping steam flow low
+2027-03-06 07:43:08,TI-4120,ALM,Low,Exchanger E-412 outlet temp high
+2027-03-06 07:56:36,FI-1310,RTN,Low,Stripping steam flow low
+2027-03-06 08:10:26,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 08:10:29,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 08:10:31,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 08:10:37,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 08:10:40,LI-2220,RTN,Low,Desalter interface high
+2027-03-06 08:10:41,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 08:10:46,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 08:10:47,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 08:10:51,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 08:13:34,LI-1120,ALM,Medium,Reflux drum level high
+2027-03-06 08:33:12,LI-1120,RTN,Medium,Reflux drum level high
+2027-03-06 08:40:51,TI-4120,RTN,Low,Exchanger E-412 outlet temp high
+2027-03-06 08:57:48,TI-4120,ALM,Low,Exchanger E-412 outlet temp high
+2027-03-06 09:04:35,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 09:04:40,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 09:04:45,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 09:04:48,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 09:04:51,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 09:04:56,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 09:10:32,TI-4120,RTN,Low,Exchanger E-412 outlet temp high
+2027-03-06 09:14:01,FI-1310,ALM,Low,Stripping steam flow low
+2027-03-06 09:40:47,FI-1310,RTN,Low,Stripping steam flow low
+2027-03-06 09:44:21,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 09:44:25,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 09:53:59,FI-1201,ALM,Low,Crude charge flow low
+2027-03-06 09:54:03,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-06 09:56:29,FI-1201,RTN,Low,Crude charge flow low
+2027-03-06 09:58:31,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-06 10:00:59,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 10:01:04,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 10:03:54,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 10:04:00,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 12:02:09,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 12:02:12,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 12:02:20,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 12:02:25,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 12:02:28,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 12:02:33,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 12:02:35,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 12:02:40,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 12:02:40,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 12:02:42,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 12:02:46,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 12:02:51,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 13:35:10,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 13:35:14,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 14:53:14,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 14:53:19,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 15:16:16,FI-1201,ALM,Low,Crude charge flow low
+2027-03-06 15:16:24,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-06 15:17:46,FI-1201,RTN,Low,Crude charge flow low
+2027-03-06 15:19:02,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-06 16:04:03,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 16:04:07,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 16:11:54,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 16:12:00,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 16:16:14,LI-2220,ALM,Low,Desalter interface high
+2027-03-06 16:26:57,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 16:27:01,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 16:27:08,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 16:27:12,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 16:27:14,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 16:27:16,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 16:27:26,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 16:27:31,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 16:27:34,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 16:27:36,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 16:27:39,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 16:27:40,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 16:36:45,LI-2220,RTN,Low,Desalter interface high
+2027-03-06 16:56:56,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 16:56:58,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 16:57:03,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 16:57:08,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 16:57:15,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 16:57:19,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 16:57:20,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 16:57:23,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 17:05:11,TI-1105,ALM,Low,Atm column top temp high
+2027-03-06 17:08:42,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 17:08:44,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 17:18:47,FI-1310,ALM,Low,Stripping steam flow low
+2027-03-06 17:26:31,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 17:26:33,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 17:26:37,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 17:26:41,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 17:26:48,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 17:26:52,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 17:26:54,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 17:27:00,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 17:37:39,FI-1310,RTN,Low,Stripping steam flow low
+2027-03-06 17:44:09,TI-1105,RTN,Low,Atm column top temp high
+2027-03-06 19:05:14,TI-3301,ALM,Low,Heater pass 1 outlet temp high
+2027-03-06 19:10:36,TI-3301,RTN,Low,Heater pass 1 outlet temp high
+2027-03-06 20:05:13,FI-5010,ALM,Medium,Fuel gas flow low
+2027-03-06 20:11:35,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 20:11:37,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 20:11:45,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 20:11:48,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 20:11:51,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 20:11:57,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 20:14:00,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 20:14:03,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 20:14:08,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 20:14:12,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 20:14:13,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 20:14:14,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 20:14:24,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 20:14:27,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 20:14:31,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 20:14:35,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 20:26:09,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 20:26:15,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 20:26:20,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 20:26:25,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 20:26:27,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 20:26:29,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 20:27:40,FI-5010,RTN,Medium,Fuel gas flow low
+2027-03-06 21:06:33,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 21:06:36,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 21:06:40,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 21:06:43,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 21:06:46,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 21:06:49,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 21:06:57,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 21:07:01,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 21:07:06,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 21:07:10,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 21:07:13,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 21:07:18,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 21:09:19,VI-7002,ALM,High,Pump P-701 vibration high
+2027-03-06 21:24:57,VI-7002,RTN,High,Pump P-701 vibration high
+2027-03-06 22:20:44,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 22:20:48,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 22:20:49,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 22:20:51,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 22:20:58,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 22:21:01,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 22:21:05,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 22:21:10,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 22:21:14,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 22:21:18,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 22:30:24,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 22:30:30,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 22:46:49,PI-5020,ALM,Low,Fuel gas header pressure low
+2027-03-06 22:51:49,FI-1201,ALM,Low,Crude charge flow low
+2027-03-06 22:51:52,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-06 22:53:10,FI-1201,RTN,Low,Crude charge flow low
+2027-03-06 22:57:21,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-06 23:34:22,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-06 23:34:25,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-06 23:36:57,PI-5020,RTN,Low,Fuel gas header pressure low
+2027-03-06 23:56:23,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 23:56:27,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 23:56:34,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 23:56:37,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 23:56:43,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 23:56:47,LI-2104,RTN,Medium,Desalter water level high
+2027-03-06 23:56:50,LI-2104,ALM,Medium,Desalter water level high
+2027-03-06 23:56:53,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 00:36:11,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 00:36:16,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 00:36:16,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 00:36:21,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 00:36:24,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 00:36:30,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 00:48:06,TI-3301,ALM,Low,Heater pass 1 outlet temp high
+2027-03-07 00:55:38,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 00:55:42,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 01:15:33,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 01:15:39,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 01:20:36,TI-3301,RTN,Low,Heater pass 1 outlet temp high
+2027-03-07 02:23:35,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 02:23:39,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 02:39:21,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 02:39:24,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 03:19:53,PI-5020,ALM,Low,Fuel gas header pressure low
+2027-03-07 03:29:07,FI-1201,ALM,Low,Crude charge flow low
+2027-03-07 03:29:12,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-07 03:29:23,PI-5020,RTN,Low,Fuel gas header pressure low
+2027-03-07 03:31:57,FI-1201,RTN,Low,Crude charge flow low
+2027-03-07 03:32:23,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-07 03:37:14,VI-7002,ALM,High,Pump P-701 vibration high
+2027-03-07 03:38:01,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 03:38:07,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 03:42:54,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 03:43:00,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 04:23:36,VI-7002,RTN,High,Pump P-701 vibration high
+2027-03-07 04:26:39,LI-2220,ALM,Low,Desalter interface high
+2027-03-07 04:45:16,LI-2220,RTN,Low,Desalter interface high
+2027-03-07 04:48:30,PI-2210,ALM,Low,Desalter pressure low
+2027-03-07 05:43:01,PI-2210,RTN,Low,Desalter pressure low
+2027-03-07 05:49:58,FI-5010,ALM,Medium,Fuel gas flow low
+2027-03-07 06:03:58,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 06:04:01,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 06:10:41,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 06:10:45,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 06:25:03,PI-2210,ALM,Low,Desalter pressure low
+2027-03-07 06:35:11,FI-5010,RTN,Medium,Fuel gas flow low
+2027-03-07 06:46:15,PI-2210,RTN,Low,Desalter pressure low
+2027-03-07 06:57:53,PI-1110,ALM,Low,Column pressure high
+2027-03-07 07:19:01,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 07:19:07,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 07:40:37,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 07:40:39,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 07:56:03,PI-1110,RTN,Low,Column pressure high
+2027-03-07 08:06:13,LI-2220,ALM,Low,Desalter interface high
+2027-03-07 08:07:37,PI-2210,ALM,Low,Desalter pressure low
+2027-03-07 08:30:16,LI-2220,ALM,Low,Desalter interface high
+2027-03-07 08:34:22,LI-2220,RTN,Low,Desalter interface high
+2027-03-07 08:50:37,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 08:50:41,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 08:53:13,PI-2210,RTN,Low,Desalter pressure low
+2027-03-07 08:53:27,LI-2220,RTN,Low,Desalter interface high
+2027-03-07 09:29:22,FI-5010,ALM,Medium,Fuel gas flow low
+2027-03-07 09:31:42,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 09:31:49,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 09:54:18,FI-5010,RTN,Medium,Fuel gas flow low
+2027-03-07 10:03:18,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 10:03:22,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 10:03:28,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 10:03:33,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 10:03:39,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 10:03:43,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 10:03:44,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 10:03:46,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 10:03:49,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 10:03:53,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 10:03:53,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 10:03:59,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 10:40:54,PI-2210,ALM,Low,Desalter pressure low
+2027-03-07 10:50:53,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 10:50:56,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 11:15:43,PI-2210,RTN,Low,Desalter pressure low
+2027-03-07 11:29:16,TI-1105,ALM,Low,Atm column top temp high
+2027-03-07 12:02:05,TI-1105,RTN,Low,Atm column top temp high
+2027-03-07 12:13:52,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 12:13:57,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 12:13:59,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 12:14:02,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 12:14:08,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 12:14:10,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 12:14:19,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 12:14:22,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 12:14:27,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 12:14:32,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 12:14:32,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 12:14:35,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 12:21:34,PI-1110,ALM,Low,Column pressure high
+2027-03-07 12:43:30,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 12:43:36,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 12:50:56,PI-2210,ALM,Low,Desalter pressure low
+2027-03-07 12:52:07,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 12:52:13,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 13:00:32,PI-1110,RTN,Low,Column pressure high
+2027-03-07 13:24:51,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 13:24:53,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 13:24:58,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 13:25:03,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 13:25:07,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 13:25:13,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 13:25:15,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 13:25:21,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 13:25:22,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 13:25:27,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 13:46:40,PI-2210,RTN,Low,Desalter pressure low
+2027-03-07 13:52:40,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 13:52:42,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 14:40:36,PI-1110,ALM,Low,Column pressure high
+2027-03-07 14:45:27,PI-2210,ALM,Low,Desalter pressure low
+2027-03-07 14:51:10,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 14:51:12,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 15:02:02,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 15:02:05,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 15:02:11,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 15:02:16,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 15:02:17,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 15:02:23,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 15:02:26,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 15:02:31,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 15:02:34,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 15:02:38,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 15:02:44,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 15:02:47,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 15:18:09,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 15:18:12,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 15:23:56,LI-1120,ALM,Medium,Reflux drum level high
+2027-03-07 15:25:29,PI-1110,RTN,Low,Column pressure high
+2027-03-07 15:31:47,LI-1120,RTN,Medium,Reflux drum level high
+2027-03-07 15:39:34,PI-2210,RTN,Low,Desalter pressure low
+2027-03-07 15:46:30,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 15:46:33,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 15:46:37,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 15:46:40,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 15:46:42,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 15:46:45,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 15:46:50,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 15:46:55,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 15:51:51,FI-1201,ALM,Low,Crude charge flow low
+2027-03-07 15:51:55,FI-1202,ALM,Low,Crude charge pass B flow low
+2027-03-07 15:52:03,PI-5020,ALM,Low,Fuel gas header pressure low
+2027-03-07 15:53:19,FI-1201,RTN,Low,Crude charge flow low
+2027-03-07 15:54:03,FI-1202,RTN,Low,Crude charge pass B flow low
+2027-03-07 16:06:29,PI-5020,RTN,Low,Fuel gas header pressure low
+2027-03-07 16:34:30,PI-5020,ALM,Low,Fuel gas header pressure low
+2027-03-07 17:00:33,PI-5020,RTN,Low,Fuel gas header pressure low
+2027-03-07 17:20:32,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 17:20:35,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 17:21:50,FI-1310,ALM,Low,Stripping steam flow low
+2027-03-07 17:37:49,FI-1310,RTN,Low,Stripping steam flow low
+2027-03-07 17:59:04,VI-7002,ALM,High,Pump P-701 vibration high
+2027-03-07 18:05:59,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 18:06:04,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 18:52:36,VI-7002,RTN,High,Pump P-701 vibration high
+2027-03-07 19:20:19,TI-4120,ALM,Low,Exchanger E-412 outlet temp high
+2027-03-07 19:36:40,TI-4120,RTN,Low,Exchanger E-412 outlet temp high
+2027-03-07 20:27:03,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 20:27:07,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 20:37:35,LI-1120,ALM,Medium,Reflux drum level high
+2027-03-07 21:12:31,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 21:12:36,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 21:12:42,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 21:12:44,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 21:12:53,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 21:12:56,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 21:13:05,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 21:13:07,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 21:36:49,LI-1120,RTN,Medium,Reflux drum level high
+2027-03-07 21:42:48,FI-1310,ALM,Low,Stripping steam flow low
+2027-03-07 21:48:38,FI-1310,RTN,Low,Stripping steam flow low
+2027-03-07 21:55:09,TI-1105,ALM,Low,Atm column top temp high
+2027-03-07 22:04:01,LI-1120,ALM,Medium,Reflux drum level high
+2027-03-07 22:11:10,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 22:11:14,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 22:11:20,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 22:11:24,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 22:11:26,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 22:11:31,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 22:11:37,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 22:11:42,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 22:11:49,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 22:11:54,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 22:30:51,TI-3301,ALM,Low,Heater pass 1 outlet temp high
+2027-03-07 22:36:21,PI-2210,ALM,Low,Desalter pressure low
+2027-03-07 22:54:51,TI-1105,RTN,Low,Atm column top temp high
+2027-03-07 23:02:31,LI-1120,RTN,Medium,Reflux drum level high
+2027-03-07 23:07:49,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 23:07:52,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 23:07:59,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 23:08:03,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 23:08:07,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 23:08:11,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 23:13:20,PI-2210,RTN,Low,Desalter pressure low
+2027-03-07 23:18:12,PI-2210,ALM,Low,Desalter pressure low
+2027-03-07 23:25:13,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 23:25:16,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 23:25:19,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 23:25:22,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 23:25:24,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 23:25:27,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 23:25:33,LI-2104,ALM,Medium,Desalter water level high
+2027-03-07 23:25:35,LI-2104,RTN,Medium,Desalter water level high
+2027-03-07 23:29:44,TI-3301,RTN,Low,Heater pass 1 outlet temp high
+2027-03-07 23:32:56,LI-1120,ALM,Medium,Reflux drum level high
+2027-03-07 23:49:19,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 23:49:24,TI-3307,RTN,High,Heater pass 3 skin temp high
+2027-03-07 23:53:25,PI-2210,RTN,Low,Desalter pressure low
+2027-03-07 23:56:44,LI-1120,RTN,Medium,Reflux drum level high
+2027-03-07 23:58:38,TI-3307,ALM,High,Heater pass 3 skin temp high
+2027-03-07 23:58:44,TI-3307,RTN,High,Heater pass 3 skin temp high
