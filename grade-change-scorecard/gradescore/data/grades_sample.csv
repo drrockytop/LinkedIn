@@ -1,0 +1,5 @@
+grade,bw_target,bw_tol,moisture_target,moisture_tol,tons_per_hour
+MD-112,112,2.5,8.0,0.6,40
+LB-127,127,2.5,7.5,0.6,42
+LB-150,150,3.0,7.5,0.6,45
+LB-186,186,3.5,7.8,0.6,47

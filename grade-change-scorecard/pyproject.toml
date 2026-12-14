@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grade-change-scorecard"
+version = "0.1.0"
+description = "Score every paper machine grade change against the best run of the same change."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Matt Alberts"}]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.3"]
+
+[project.scripts]
+grade-scorecard = "gradescore.cli:main"
+
+[tool.setuptools]
+packages = ["gradescore"]
+
+[tool.setuptools.package-data]
+gradescore = ["data/*.csv"]
