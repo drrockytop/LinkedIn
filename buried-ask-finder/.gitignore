@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+.env
+dashboard.html
+sent.html
+# never commit your own mail
+*.mbox
+*.eml
+!buriedask/data/sent_sample.mbox
