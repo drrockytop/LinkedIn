@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "buried-ask-finder"
+version = "0.1.0"
+description = "Count how many words a reader gets through before your email asks for anything."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Matt Alberts"}]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest==8.3.3"]
+
+[project.scripts]
+buried-ask = "buriedask.cli:main"
+
+[tool.setuptools]
+packages = ["buriedask"]
+
+[tool.setuptools.package-data]
+buriedask = ["data/*.mbox"]
