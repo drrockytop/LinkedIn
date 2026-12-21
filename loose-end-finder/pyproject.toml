@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loose-end-finder"
+version = "0.1.0"
+description = "Find the problems a shift log wrote up and then never mentioned again."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Matt Alberts"}]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.3"]
+
+[project.scripts]
+loose-ends = "looseends.cli:main"
+
+[tool.setuptools]
+packages = ["looseends"]
+
+[tool.setuptools.package-data]
+looseends = ["data/*.csv"]
