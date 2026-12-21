@@ -1,0 +1,41 @@
+LOOSE END FINDER  (synthetic sample)
+2026-11-16 06:00, 56 shifts of 12 h, 364 entries (223 name equipment)
+
+Problems written up      32
+Closed in writing        18  (typically 2 shifts after the first write-up)
+Still being talked about 3
+NEVER CLOSED, GONE QUIET 11  (34%)  no mention for 6+ shifts
+
+LOOSE ENDS (most written up first, not a risk ranking)
+  P-204A   leak         7 write-ups, silent 38 shifts  last: "Will monitor."
+  E-310    plugging     5 write-ups, silent 33 shifts  last: "Passed to days."
+  LV-2215  sticking     4 write-ups, silent 28 shifts  last: "Will monitor."
+  FT-1107  bad reading  3 write-ups, silent 39 shifts  last: "Told the instrument shop."
+  TK-62    vibration    3 write-ups, silent 22 shifts  last: "Will keep an eye on it."
+  P-118B   high amps    3 write-ups, silent 14 shifts  last: "WO 48390 written."
+  K-101    plugging     2 write-ups, silent 26 shifts  last: "Waiting on filter elements."
+  HV-330   leak         2 write-ups, silent 23 shifts  last: "Will monitor."
+  AT-905   bad reading  2 write-ups, silent 12 shifts  last: "Called the analyzer tech."
+  ST-418   passing       1 write-up, silent 41 shifts  last: "WO 48251 written."
+  TI-442   bad reading   1 write-up, silent 37 shifts  last: "Will monitor."
+
+LAST WORDS BEFORE SILENCE
+    5  will monitor
+    3  passed to someone else
+    2  work order written
+    1  waiting on parts
+
+WENT QUIET, THEN CAME BACK
+  E-215    leak        silent 19 shifts, then written up again
+  P-407    leak        silent 15 shifts, then written up again
+  FT-1107  bad reading silent 6 shifts, then written up again
+
+ASK AT THE NEXT HANDOVER
+  [ ] P-204A leak: last written up Wed Nov 25 00:46. Fixed, or forgotten?
+  [ ] E-310 plugging: last written up Fri Nov 27 16:27. Fixed, or forgotten?
+  [ ] LV-2215 sticking: last written up Mon Nov 30 02:42. Fixed, or forgotten?
+  [ ] FT-1107 bad reading: last written up Tue Nov 24 09:52. Fixed, or forgotten?
+  [ ] TK-62 vibration: last written up Wed Dec 02 20:53. Fixed, or forgotten?
+
+Advisory only. Silence in the log does not prove the problem is still there, or that it is gone. Go and look.
+
