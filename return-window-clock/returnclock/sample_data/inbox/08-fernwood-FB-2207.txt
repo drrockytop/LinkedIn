@@ -1,0 +1,12 @@
+From: Fernwood Books <orders@fernwoodbooks.example>
+To: you@example.com
+Subject: Order FB-2207 received
+Date: Sat, 12 Dec 2026 09:31:15 -0500
+
+Order number: FB-2207
+Order date: Dec 12, 2026
+
+1 x Mountain trilogy hardcover box set    $64.00
+
+Total: $64.00
+(Synthetic sample email for Return Window Clock.)

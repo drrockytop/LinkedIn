@@ -1,0 +1,8 @@
+From: Bigcart <ship-confirm@bigcart.example>
+To: you@example.com
+Subject: Delivered: your package
+Date: Sun, 13 Dec 2026 16:48:00 -0500
+
+Your package for order BC-772014 was delivered on December 13, 2026.
+It was left at the front door.
+(Synthetic sample email for Return Window Clock.)

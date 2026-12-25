@@ -1,0 +1,13 @@
+From: Northpine Outfitters <orders@northpine.example>
+To: you@example.com
+Subject: Order NP-31877 confirmed
+Date: Tue, 08 Dec 2026 12:01:09 -0500
+
+Order number: NP-31877
+Order date: December 8, 2026
+
+1 x Down vest, spruce, M    $129.00
+1 x Grid fleece pullover    $69.00
+
+Subtotal: $198.00
+(Synthetic sample email for Return Window Clock.)

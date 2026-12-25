@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "return-window-clock"
+version = "0.1.0"
+description = "See which return deadlines close first, from the order emails you already have. Workbench #10."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Matt Alberts" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest==8.3.4"]
+
+[project.scripts]
+return-clock = "returnclock.cli:main"
+
+[tool.setuptools]
+packages = ["returnclock"]
+
+[tool.setuptools.package-data]
+returnclock = ["sample_data/*.csv", "sample_data/inbox/*.txt"]

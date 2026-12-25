@@ -1,0 +1,14 @@
+From: Northpine Outfitters <orders@northpine.example>
+To: you@example.com
+Subject: Order NP-30418 confirmed
+Date: Sat, 24 Oct 2026 10:12:44 -0400
+
+Thanks for shopping with Northpine.
+
+Order number: NP-30418
+Order date: October 24, 2026
+
+1 x Wool overshirt, charcoal, L    $89.00
+
+Subtotal: $89.00
+(Synthetic sample email for Return Window Clock.)

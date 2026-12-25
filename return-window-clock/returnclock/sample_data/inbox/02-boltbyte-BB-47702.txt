@@ -1,0 +1,12 @@
+From: Bolt & Byte Electronics <orders@boltandbyte.example>
+To: you@example.com
+Subject: Your order BB-47702 is confirmed
+Date: Sat, 28 Nov 2026 07:03:19 -0500
+
+Order #: BB-47702
+Ordered on: Nov 28, 2026
+
+1 x Smartwatch, 42 mm, graphite    $199.00
+
+Order total: $199.00
+(Synthetic sample email for Return Window Clock.)

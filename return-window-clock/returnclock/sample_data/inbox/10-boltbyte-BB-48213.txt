@@ -1,0 +1,13 @@
+From: Bolt & Byte Electronics <orders@boltandbyte.example>
+To: you@example.com
+Subject: Your order BB-48213 is confirmed
+Date: Mon, 14 Dec 2026 19:42:10 -0500
+
+Order #: BB-48213
+Ordered on: Dec 14, 2026
+
+1 x Over-ear noise-cancelling headphones    $249.00
+1 x USB-C charging dock    $39.00
+
+Order total: $288.00
+(Synthetic sample email for Return Window Clock.)
