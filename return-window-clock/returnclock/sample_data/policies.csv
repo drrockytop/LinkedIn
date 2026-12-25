@@ -1,0 +1,9 @@
+store,category,days,starts,holiday_from,holiday_to,holiday_until,note
+Northpine Outfitters,*,30,order,2026-11-01,2026-12-24,2027-01-15,
+Bolt & Byte Electronics,*,30,order,2026-11-01,2026-12-24,2027-01-15,
+Bolt & Byte Electronics,electronics,15,order,,,,electronics get 15 days all year
+Bigcart,*,30,delivery,2026-11-01,2026-12-31,2027-01-31,
+KasePoint,*,14,delivery,,,,marketplace seller: own policy
+Hearthline Home,*,60,order,,,,
+Fernwood Books,*,14,delivery,,,,
+Crest Toys,*,90,order,,,,

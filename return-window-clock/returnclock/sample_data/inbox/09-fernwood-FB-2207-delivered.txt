@@ -1,0 +1,7 @@
+From: Fernwood Books <orders@fernwoodbooks.example>
+To: you@example.com
+Subject: Your books have arrived
+Date: Wed, 16 Dec 2026 14:05:42 -0500
+
+Good news: order FB-2207 was delivered on Wednesday, December 16, 2026.
+(Synthetic sample email for Return Window Clock.)

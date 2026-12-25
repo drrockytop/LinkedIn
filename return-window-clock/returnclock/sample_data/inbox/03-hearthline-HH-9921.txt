@@ -1,0 +1,13 @@
+From: "Hearthline Home" <hello@hearthline.example>
+To: you@example.com
+Subject: We got your order HH-9921
+Date: Mon, 30 Nov 2026 21:40:02 -0500
+
+Order number: HH-9921
+Order placed: 11/30/2026
+
+Item: Enameled dutch oven, 6 qt | Qty: 1 | Price: $139.00
+Item: Chef knife set, 3 piece | Qty: 1 | Price: $79.00
+
+Total: $218.00
+(Synthetic sample email for Return Window Clock.)

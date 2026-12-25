@@ -1,0 +1,13 @@
+From: Bigcart <ship-confirm@bigcart.example>
+To: you@example.com
+Subject: Your Bigcart order BC-772014
+Date: Thu, 10 Dec 2026 22:15:37 -0500
+
+Order number: BC-772014
+Order placed: December 10, 2026
+
+1 x Compact air fryer, 4 qt    $119.00   Sold by: Bigcart
+1 x Rugged phone case, clear    $24.00   Sold by: KasePoint
+
+Order total: $143.00
+(Synthetic sample email for Return Window Clock.)
