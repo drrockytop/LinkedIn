@@ -1,0 +1,338 @@
+date,station,defect,qty
+2026-01-05,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-01-05,OP18 Liftgate,Scratch: liftgate paint,2
+2026-01-05,OP55 Glass,Seal not seated: windshield,1
+2026-01-06,OP25 Door trim,Missing clip: door trim panel,2
+2026-01-06,OP47 Underbody,Hose clamp misaligned,1
+2026-01-07,OP55 Glass,Seal not seated: windshield,1
+2026-01-08,OP31 IP harness,Connector not seated: IP harness,1
+2026-01-08,OP40 Seat install,Torque miss: seat bolt,1
+2026-01-08,OP47 Underbody,Hose clamp misaligned,2
+2026-01-08,OP62 Fluid fill,Short fill: coolant,1
+2026-01-09,OP33 Headliner,Headliner clip loose,1
+2026-01-09,OP55 Glass,Seal not seated: windshield,2
+2026-01-10,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-01-10,OP55 Glass,Seal not seated: windshield,2
+2026-01-10,OP62 Fluid fill,Short fill: coolant,1
+2026-01-11,OP40 Seat install,Torque miss: seat bolt,2
+2026-01-11,OP47 Underbody,Hose clamp misaligned,1
+2026-01-12,OP18 Liftgate,Scratch: liftgate paint,2
+2026-01-12,OP33 Headliner,Headliner clip loose,1
+2026-01-12,OP55 Glass,Seal not seated: windshield,1
+2026-01-13,OP40 Seat install,Torque miss: seat bolt,1
+2026-01-14,OP25 Door trim,Missing clip: door trim panel,1
+2026-01-14,OP33 Headliner,Headliner clip loose,1
+2026-01-15,OP08 Hood fit,Gap out of spec: hood to fender,2
+2026-01-15,OP18 Liftgate,Scratch: liftgate paint,1
+2026-01-15,OP47 Underbody,Hose clamp misaligned,1
+2026-01-16,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-01-16,OP25 Door trim,Missing clip: door trim panel,1
+2026-01-16,OP47 Underbody,Hose clamp misaligned,2
+2026-01-16,OP55 Glass,Seal not seated: windshield,1
+2026-01-17,OP25 Door trim,Missing clip: door trim panel,1
+2026-01-17,OP31 IP harness,Connector not seated: IP harness,1
+2026-01-17,OP33 Headliner,Headliner clip loose,1
+2026-01-17,OP47 Underbody,Hose clamp misaligned,1
+2026-01-18,OP31 IP harness,Connector not seated: IP harness,2
+2026-01-18,OP40 Seat install,Torque miss: seat bolt,2
+2026-01-18,OP55 Glass,Seal not seated: windshield,2
+2026-01-19,OP55 Glass,Seal not seated: windshield,1
+2026-01-19,OP62 Fluid fill,Short fill: coolant,1
+2026-01-19,OP70 Final line,Label missing: tire placard,1
+2026-01-20,OP18 Liftgate,Scratch: liftgate paint,2
+2026-01-20,OP40 Seat install,Torque miss: seat bolt,1
+2026-01-20,OP55 Glass,Seal not seated: windshield,1
+2026-01-21,OP18 Liftgate,Scratch: liftgate paint,1
+2026-01-22,OP25 Door trim,Missing clip: door trim panel,1
+2026-01-22,OP31 IP harness,Connector not seated: IP harness,1
+2026-01-23,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-01-23,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-01-23,OP18 Liftgate,Scratch: liftgate paint,1
+2026-01-23,OP25 Door trim,Missing clip: door trim panel,1
+2026-01-23,OP47 Underbody,Hose clamp misaligned,2
+2026-01-24,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-01-24,OP33 Headliner,Headliner clip loose,1
+2026-01-24,OP55 Glass,Seal not seated: windshield,2
+2026-01-25,OP40 Seat install,Torque miss: seat bolt,1
+2026-01-26,OP18 Liftgate,Scratch: liftgate paint,1
+2026-01-26,OP70 Final line,Label missing: tire placard,2
+2026-01-27,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-01-27,OP40 Seat install,Torque miss: seat bolt,1
+2026-01-28,OP08 Hood fit,Gap out of spec: hood to fender,2
+2026-01-28,OP52 Console,Console screw stripped,1
+2026-01-29,OP40 Seat install,Torque miss: seat bolt,2
+2026-01-30,OP31 IP harness,Connector not seated: IP harness,1
+2026-01-30,OP52 Console,Console screw stripped,1
+2026-01-31,OP62 Fluid fill,Short fill: coolant,1
+2026-02-01,OP18 Liftgate,Scratch: liftgate paint,1
+2026-02-01,OP40 Seat install,Torque miss: seat bolt,1
+2026-02-01,OP52 Console,Console screw stripped,2
+2026-02-02,OP70 Final line,Label missing: tire placard,1
+2026-02-03,OP25 Door trim,Missing clip: door trim panel,1
+2026-02-04,OP18 Liftgate,Scratch: liftgate paint,1
+2026-02-05,OP18 Liftgate,Scratch: liftgate paint,2
+2026-02-05,OP25 Door trim,Missing clip: door trim panel,2
+2026-02-05,OP31 IP harness,Connector not seated: IP harness,1
+2026-02-05,OP62 Fluid fill,Short fill: coolant,2
+2026-02-06,OP25 Door trim,Missing clip: door trim panel,1
+2026-02-06,OP40 Seat install,Torque miss: seat bolt,1
+2026-02-07,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-02-07,OP40 Seat install,Torque miss: seat bolt,1
+2026-02-07,OP47 Underbody,Hose clamp misaligned,2
+2026-02-08,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-02-08,OP33 Headliner,Headliner clip loose,1
+2026-02-08,OP62 Fluid fill,Short fill: coolant,2
+2026-02-09,OP12 Wheel line,Wrong part: wheel center cap,2
+2026-02-09,OP47 Underbody,Hose clamp misaligned,2
+2026-02-09,OP52 Console,Console screw stripped,1
+2026-02-10,OP52 Console,Console screw stripped,1
+2026-02-11,OP31 IP harness,Connector not seated: IP harness,1
+2026-02-11,OP40 Seat install,Torque miss: seat bolt,1
+2026-02-11,OP52 Console,Console screw stripped,1
+2026-02-13,OP40 Seat install,Torque miss: seat bolt,1
+2026-02-14,OP31 IP harness,Connector not seated: IP harness,1
+2026-02-14,OP40 Seat install,Torque miss: seat bolt,2
+2026-02-14,OP55 Glass,Seal not seated: windshield,1
+2026-02-17,OP62 Fluid fill,Short fill: coolant,1
+2026-02-18,OP18 Liftgate,Scratch: liftgate paint,1
+2026-02-18,OP40 Seat install,Torque miss: seat bolt,1
+2026-02-18,OP70 Final line,Label missing: tire placard,1
+2026-02-19,OP25 Door trim,Missing clip: door trim panel,1
+2026-02-19,OP40 Seat install,Torque miss: seat bolt,2
+2026-02-20,OP18 Liftgate,Scratch: liftgate paint,1
+2026-02-20,OP31 IP harness,Connector not seated: IP harness,1
+2026-02-21,OP18 Liftgate,Scratch: liftgate paint,1
+2026-02-21,OP25 Door trim,Missing clip: door trim panel,2
+2026-02-21,OP47 Underbody,Hose clamp misaligned,1
+2026-02-22,OP25 Door trim,Missing clip: door trim panel,2
+2026-02-22,OP40 Seat install,Torque miss: seat bolt,2
+2026-02-22,OP52 Console,Console screw stripped,1
+2026-02-22,OP62 Fluid fill,Short fill: coolant,1
+2026-02-23,OP18 Liftgate,Scratch: liftgate paint,1
+2026-02-23,OP33 Headliner,Headliner clip loose,1
+2026-02-24,OP33 Headliner,Headliner clip loose,1
+2026-02-25,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-02-25,OP25 Door trim,Missing clip: door trim panel,1
+2026-02-25,OP31 IP harness,Connector not seated: IP harness,1
+2026-02-25,OP52 Console,Console screw stripped,2
+2026-02-26,OP70 Final line,Label missing: tire placard,1
+2026-02-27,OP62 Fluid fill,Short fill: coolant,2
+2026-02-28,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-02-28,OP33 Headliner,Headliner clip loose,1
+2026-03-01,OP08 Hood fit,Gap out of spec: hood to fender,2
+2026-03-01,OP25 Door trim,Missing clip: door trim panel,1
+2026-03-01,OP47 Underbody,Hose clamp misaligned,2
+2026-03-01,OP52 Console,Console screw stripped,1
+2026-03-02,OP33 Headliner,Headliner clip loose,1
+2026-03-02,OP52 Console,Console screw stripped,1
+2026-03-03,OP33 Headliner,Headliner clip loose,2
+2026-03-06,OP25 Door trim,Missing clip: door trim panel,1
+2026-03-07,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-03-07,OP31 IP harness,Connector not seated: IP harness,1
+2026-03-09,OP25 Door trim,Missing clip: door trim panel,1
+2026-03-10,OP33 Headliner,Headliner clip loose,1
+2026-03-10,OP55 Glass,Seal not seated: windshield,1
+2026-03-11,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-03-12,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-03-12,OP55 Glass,Seal not seated: windshield,2
+2026-03-13,OP12 Wheel line,Wrong part: wheel center cap,2
+2026-03-14,OP40 Seat install,Torque miss: seat bolt,1
+2026-03-15,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-03-15,OP25 Door trim,Missing clip: door trim panel,1
+2026-03-16,OP25 Door trim,Missing clip: door trim panel,1
+2026-03-16,OP47 Underbody,Hose clamp misaligned,1
+2026-03-17,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-03-17,OP47 Underbody,Hose clamp misaligned,1
+2026-03-17,OP55 Glass,Seal not seated: windshield,1
+2026-03-18,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-03-18,OP25 Door trim,Missing clip: door trim panel,1
+2026-03-20,OP40 Seat install,Torque miss: seat bolt,1
+2026-03-21,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-03-21,OP31 IP harness,Connector not seated: IP harness,1
+2026-03-21,OP33 Headliner,Headliner clip loose,1
+2026-03-22,OP12 Wheel line,Wrong part: wheel center cap,2
+2026-03-22,OP31 IP harness,Connector not seated: IP harness,2
+2026-03-24,OP55 Glass,Seal not seated: windshield,2
+2026-03-25,OP70 Final line,Label missing: tire placard,1
+2026-03-27,OP40 Seat install,Torque miss: seat bolt,1
+2026-03-29,OP33 Headliner,Headliner clip loose,1
+2026-03-29,OP40 Seat install,Torque miss: seat bolt,1
+2026-03-31,OP25 Door trim,Missing clip: door trim panel,1
+2026-04-01,OP33 Headliner,Headliner clip loose,1
+2026-04-01,OP52 Console,Console screw stripped,1
+2026-04-02,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-04-03,OP33 Headliner,Headliner clip loose,1
+2026-04-03,OP47 Underbody,Hose clamp misaligned,1
+2026-04-03,OP62 Fluid fill,Short fill: coolant,1
+2026-04-04,OP47 Underbody,Hose clamp misaligned,1
+2026-04-04,OP55 Glass,Seal not seated: windshield,1
+2026-04-05,OP47 Underbody,Hose clamp misaligned,1
+2026-04-06,OP31 IP harness,Connector not seated: IP harness,1
+2026-04-07,OP52 Console,Console screw stripped,1
+2026-04-08,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-04-08,OP31 IP harness,Connector not seated: IP harness,1
+2026-04-08,OP47 Underbody,Hose clamp misaligned,2
+2026-04-08,OP62 Fluid fill,Short fill: coolant,2
+2026-04-09,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-04-09,OP33 Headliner,Headliner clip loose,1
+2026-04-09,OP47 Underbody,Hose clamp misaligned,1
+2026-04-10,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-04-10,OP52 Console,Console screw stripped,1
+2026-04-11,OP52 Console,Console screw stripped,1
+2026-04-11,OP62 Fluid fill,Short fill: coolant,1
+2026-04-12,OP47 Underbody,Hose clamp misaligned,1
+2026-04-12,OP52 Console,Console screw stripped,1
+2026-04-13,OP70 Final line,Label missing: tire placard,1
+2026-04-14,OP55 Glass,Seal not seated: windshield,1
+2026-04-15,OP52 Console,Console screw stripped,1
+2026-04-16,OP47 Underbody,Hose clamp misaligned,1
+2026-04-17,OP31 IP harness,Connector not seated: IP harness,2
+2026-04-17,OP47 Underbody,Hose clamp misaligned,1
+2026-04-17,OP70 Final line,Label missing: tire placard,1
+2026-04-19,OP47 Underbody,Hose clamp misaligned,1
+2026-04-19,OP62 Fluid fill,Short fill: coolant,1
+2026-04-20,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-04-20,OP33 Headliner,Headliner clip loose,1
+2026-04-21,OP47 Underbody,Hose clamp misaligned,1
+2026-04-23,OP25 Door trim,Missing clip: door trim panel,2
+2026-04-23,OP55 Glass,Seal not seated: windshield,2
+2026-04-24,OP47 Underbody,Hose clamp misaligned,2
+2026-04-24,OP52 Console,Console screw stripped,2
+2026-04-26,OP52 Console,Console screw stripped,1
+2026-04-27,OP55 Glass,Seal not seated: windshield,1
+2026-04-29,OP12 Wheel line,Wrong part: wheel center cap,2
+2026-04-30,OP52 Console,Console screw stripped,1
+2026-04-30,OP70 Final line,Label missing: tire placard,2
+2026-05-03,OP31 IP harness,Connector not seated: IP harness,2
+2026-05-06,OP55 Glass,Seal not seated: windshield,1
+2026-05-08,OP31 IP harness,Connector not seated: IP harness,1
+2026-05-08,OP47 Underbody,Hose clamp misaligned,1
+2026-05-09,OP12 Wheel line,Wrong part: wheel center cap,2
+2026-05-10,OP47 Underbody,Hose clamp misaligned,1
+2026-05-10,OP55 Glass,Seal not seated: windshield,2
+2026-05-14,OP31 IP harness,Connector not seated: IP harness,1
+2026-05-15,OP31 IP harness,Connector not seated: IP harness,1
+2026-05-16,OP31 IP harness,Connector not seated: IP harness,2
+2026-05-18,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-05-18,OP55 Glass,Seal not seated: windshield,1
+2026-05-19,OP52 Console,Console screw stripped,1
+2026-05-20,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-05-20,OP62 Fluid fill,Short fill: coolant,1
+2026-05-21,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-05-21,OP33 Headliner,Headliner clip loose,1
+2026-05-21,OP62 Fluid fill,Short fill: coolant,2
+2026-05-22,OP31 IP harness,Connector not seated: IP harness,1
+2026-05-22,OP55 Glass,Seal not seated: windshield,1
+2026-05-23,OP55 Glass,Seal not seated: windshield,2
+2026-05-23,OP62 Fluid fill,Short fill: coolant,2
+2026-05-25,OP33 Headliner,Headliner clip loose,2
+2026-05-28,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-05-28,OP40 Seat install,Torque miss: seat bolt,1
+2026-05-29,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-05-31,OP55 Glass,Seal not seated: windshield,1
+2026-06-02,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-06-03,OP31 IP harness,Connector not seated: IP harness,2
+2026-06-05,OP33 Headliner,Headliner clip loose,1
+2026-06-05,OP52 Console,Console screw stripped,1
+2026-06-05,OP55 Glass,Seal not seated: windshield,1
+2026-06-06,OP55 Glass,Seal not seated: windshield,1
+2026-06-07,OP33 Headliner,Headliner clip loose,2
+2026-06-09,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-06-09,OP33 Headliner,Headliner clip loose,1
+2026-06-09,OP52 Console,Console screw stripped,2
+2026-06-10,OP70 Final line,Label missing: tire placard,1
+2026-06-11,OP31 IP harness,Connector not seated: IP harness,1
+2026-06-11,OP33 Headliner,Headliner clip loose,1
+2026-06-11,OP55 Glass,Seal not seated: windshield,1
+2026-06-13,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-06-14,OP08 Hood fit,Gap out of spec: hood to fender,2
+2026-06-14,OP55 Glass,Seal not seated: windshield,1
+2026-06-15,OP55 Glass,Seal not seated: windshield,2
+2026-06-17,OP70 Final line,Label missing: tire placard,1
+2026-06-18,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-06-18,OP55 Glass,Seal not seated: windshield,1
+2026-06-20,OP33 Headliner,Headliner clip loose,2
+2026-06-20,OP52 Console,Console screw stripped,2
+2026-06-20,OP55 Glass,Seal not seated: windshield,1
+2026-06-21,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-06-22,OP33 Headliner,Headliner clip loose,1
+2026-06-23,OP55 Glass,Seal not seated: windshield,1
+2026-06-28,OP47 Underbody,Hose clamp misaligned,2
+2026-07-01,OP31 IP harness,Connector not seated: IP harness,1
+2026-07-01,OP52 Console,Console screw stripped,1
+2026-07-04,OP52 Console,Console screw stripped,1
+2026-07-05,OP47 Underbody,Hose clamp misaligned,2
+2026-07-05,OP70 Final line,Label missing: tire placard,1
+2026-07-08,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-07-08,OP33 Headliner,Headliner clip loose,2
+2026-07-09,OP33 Headliner,Headliner clip loose,2
+2026-07-09,OP52 Console,Console screw stripped,1
+2026-07-09,OP55 Glass,Seal not seated: windshield,1
+2026-07-10,OP33 Headliner,Headliner clip loose,1
+2026-07-11,OP31 IP harness,Connector not seated: IP harness,2
+2026-07-13,OP55 Glass,Seal not seated: windshield,1
+2026-07-14,OP12 Wheel line,Wrong part: wheel center cap,2
+2026-07-14,OP70 Final line,Label missing: tire placard,1
+2026-07-15,OP31 IP harness,Connector not seated: IP harness,1
+2026-07-15,OP55 Glass,Seal not seated: windshield,1
+2026-07-16,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-07-19,OP55 Glass,Seal not seated: windshield,2
+2026-07-21,OP31 IP harness,Connector not seated: IP harness,1
+2026-07-21,OP55 Glass,Seal not seated: windshield,1
+2026-07-23,OP47 Underbody,Hose clamp misaligned,1
+2026-07-25,OP31 IP harness,Connector not seated: IP harness,1
+2026-07-26,OP31 IP harness,Connector not seated: IP harness,1
+2026-07-28,OP47 Underbody,Hose clamp misaligned,1
+2026-08-01,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-08-03,OP47 Underbody,Hose clamp misaligned,1
+2026-08-03,OP70 Final line,Label missing: tire placard,2
+2026-08-05,OP70 Final line,Label missing: tire placard,1
+2026-08-07,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-08-10,OP47 Underbody,Hose clamp misaligned,2
+2026-08-19,OP70 Final line,Label missing: tire placard,2
+2026-08-20,OP70 Final line,Label missing: tire placard,1
+2026-08-21,OP12 Wheel line,Wrong part: wheel center cap,2
+2026-08-22,OP70 Final line,Label missing: tire placard,1
+2026-08-23,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-08-27,OP33 Headliner,Headliner clip loose,1
+2026-08-31,OP70 Final line,Label missing: tire placard,1
+2026-09-05,OP40 Seat install,Torque miss: seat bolt,1
+2026-09-05,OP70 Final line,Label missing: tire placard,1
+2026-09-09,OP31 IP harness,Connector not seated: IP harness,2
+2026-09-13,OP31 IP harness,Connector not seated: IP harness,1
+2026-09-14,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-09-14,OP31 IP harness,Connector not seated: IP harness,1
+2026-09-14,OP70 Final line,Label missing: tire placard,1
+2026-09-15,OP70 Final line,Label missing: tire placard,1
+2026-09-16,OP31 IP harness,Connector not seated: IP harness,1
+2026-09-17,OP31 IP harness,Connector not seated: IP harness,1
+2026-09-19,OP31 IP harness,Connector not seated: IP harness,2
+2026-09-21,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-09-25,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-09-26,OP31 IP harness,Connector not seated: IP harness,2
+2026-09-28,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-09-28,OP25 Door trim,Missing clip: door trim panel,1
+2026-09-28,OP70 Final line,Label missing: tire placard,1
+2026-09-30,OP70 Final line,Label missing: tire placard,1
+2026-10-01,OP12 Wheel line,Wrong part: wheel center cap,1
+2026-10-05,OP70 Final line,Label missing: tire placard,2
+2026-10-10,OP40 Seat install,Torque miss: seat bolt,1
+2026-10-10,OP70 Final line,Label missing: tire placard,2
+2026-10-17,OP31 IP harness,Connector not seated: IP harness,1
+2026-10-19,OP31 IP harness,Connector not seated: IP harness,2
+2026-10-21,OP31 IP harness,Connector not seated: IP harness,2
+2026-10-22,OP12 Wheel line,Wrong part: wheel center cap,2
+2026-10-27,OP31 IP harness,Connector not seated: IP harness,1
+2026-10-31,OP31 IP harness,Connector not seated: IP harness,1
+2026-11-05,OP70 Final line,Label missing: tire placard,1
+2026-11-13,OP25 Door trim,Missing clip: door trim panel,2
+2026-11-17,OP08 Hood fit,Gap out of spec: hood to fender,1
+2026-11-24,OP70 Final line,Label missing: tire placard,1
+2026-11-28,OP70 Final line,Label missing: tire placard,1
+2026-12-04,OP31 IP harness,Connector not seated: IP harness,1
+2026-12-04,OP70 Final line,Label missing: tire placard,1
+2026-12-07,OP31 IP harness,Connector not seated: IP harness,2
+2026-12-12,OP31 IP harness,Connector not seated: IP harness,1
+2026-12-14,OP25 Door trim,Missing clip: door trim panel,1
+2026-12-15,OP31 IP harness,Connector not seated: IP harness,1
+2026-12-16,OP31 IP harness,Connector not seated: IP harness,1

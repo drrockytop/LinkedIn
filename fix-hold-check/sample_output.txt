@@ -1,0 +1,44 @@
+FIX HOLD CHECK  sample (synthetic)
+2026-01-05 to 2026-12-17 | 52 corrective actions | 423 defects logged | window 90 days
+
+A fix 'came back' if, in the 90 days after closure, the defect ran at 50% or more of its rate in the 90 days before the CA opened.
+Came back: 33 of 47 scored (70%). 5 closed too recently to score.
+Retrain-only fixes: 14 of 16 came back (88%).
+Error-proof and automate fixes: 1 of 10 came back (10%).
+Median days from closure to the first repeat: 7.
+Root cause names a person in 29 CAs; 21 of those got only training or no clear change.
+
+BY FIX TYPE (strongest first)       scored  came back  rate  too new
+  Error-proof                          6          0    0%        1
+  Automate                             4          1   25%        1
+  Simplify                             5          4   80%        1
+  Inspect                             12         11   92%        1
+  Retrain only                        16         14   88%        0
+  Unclear                              4          3   75%        1
+
+STATIONS WHERE FIXES DID NOT HOLD
+  OP31 IP harness      Connector not seated: IP harness     5 of 7 CAs came back  [Retrain only > Retrain only > Inspect > Inspect > Inspect > Inspect > Simplify]
+  OP55 Glass           Seal not seated: windshield          4 of 6 CAs came back  [Simplify > Inspect > Automate > Unclear > Retrain only > Error-proof]
+  OP33 Headliner       Headliner clip loose                 4 of 5 CAs came back  [Inspect > Retrain only > Inspect > Simplify > Error-proof]
+  OP47 Underbody       Hose clamp misaligned                3 of 5 CAs came back  [Inspect > Retrain only > Retrain only > Simplify > Automate]
+  OP08 Hood fit        Gap out of spec: hood to fender      3 of 4 CAs came back  [Retrain only > Simplify > Unclear > Automate]
+
+CAME BACK (latest first)
+  CA-2647 OP70 Final line      Unclear       10 before > 12 after, first in  8 d  "Reviewed at production meeting"
+      first look: The action does not say what changed at the station. What physically changed?
+  CA-2645 OP31 IP harness      Inspect       16 before > 15 after, first in 44 d  "Added 100% check at end of line audit"
+      first look: Inspection finds it later. Can the station detect or block it where it happens?
+  CA-2639 OP33 Headliner       Simplify      11 before >  9 after, first in  1 d  "Moved fastener tray to point of use"
+      first look: Root cause names a person. What about the station let the miss happen?
+  CA-2638 OP55 Glass           Unclear       15 before > 14 after, first in  1 d  "Monitoring for two weeks"
+      first look: The action does not say what changed at the station. What physically changed?
+  CA-2636 OP12 Wheel line      Inspect       15 before >  9 after, first in 20 d  "Added 100% check at end of line audit"
+      first look: Inspection finds it later. Can the station detect or block it where it happens?
+  CA-2635 OP31 IP harness      Inspect       14 before > 10 after, first in  8 d  "Increased audit frequency to every 20 units"
+      first look: Inspection finds it later. Can the station detect or block it where it happens?
+  CA-2633 OP55 Glass           Automate      11 before > 22 after, first in  2 d  "Robot applies seal bead; bead vision check a"
+      first look: A strong fix and it still came back. Check whether it is working as designed or being bypassed.
+  CA-2632 OP08 Hood fit        Unclear       13 before >  8 after, first in 25 d  "Reviewed at production meeting"
+      first look: The action does not say what changed at the station. What physically changed?
+
+Advisory only: a review list for the quality team. It changes nothing on the line.

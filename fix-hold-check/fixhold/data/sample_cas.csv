@@ -1,0 +1,53 @@
+ca_id,opened,closed,station,defect,root_cause,action
+CA-2601,2026-01-09,2026-01-23,OP55 Glass,Seal not seated: windshield,Parts presented away from point of use,Color-coded bins and dedicated rack at station
+CA-2602,2026-01-15,2026-01-24,OP18 Liftgate,Scratch: liftgate paint,Parts presented away from point of use,Added gauge check every hour at station
+CA-2603,2026-01-11,2026-01-24,OP47 Underbody,Hose clamp misaligned,Parts presented away from point of use,Team leader layered audit added to checklist
+CA-2604,2026-01-16,2026-01-27,OP08 Hood fit,Gap out of spec: hood to fender,Operator error,Awareness session held; signed training record
+CA-2605,2026-01-16,2026-01-27,OP25 Door trim,Missing clip: door trim panel,Similar part numbers stored side by side,Shadow board and 5S of station; visual aid at eye level
+CA-2606,2026-01-14,2026-01-27,OP33 Headliner,Headliner clip loose,Tool or process not monitored,Team leader layered audit added to checklist
+CA-2607,2026-01-13,2026-01-29,OP40 Seat install,Torque miss: seat bolt,Operator missed step during rebalance,Retrained operators on work instruction
+CA-2608,2026-01-18,2026-01-31,OP31 IP harness,Connector not seated: IP harness,Operator error,Updated work instruction and retrained crew
+CA-2609,2026-01-19,2026-02-01,OP62 Fluid fill,Short fill: coolant,Operator did not follow work instruction,Operator coached and re-certified on station
+CA-2610,2026-02-01,2026-02-12,OP52 Console,Console screw stripped,Operator did not follow work instruction,Updated work instruction and retrained crew
+CA-2611,2026-02-02,2026-02-13,OP70 Final line,Label missing: tire placard,Operator did not follow work instruction,Retrained operators on work instruction
+CA-2612,2026-02-04,2026-02-19,OP18 Liftgate,Scratch: liftgate paint,"Human error, new team member",Team leader layered audit added to checklist
+CA-2613,2026-02-08,2026-02-21,OP12 Wheel line,Wrong part: wheel center cap,Operator missed step during rebalance,Operator coached and re-certified on station
+CA-2614,2026-02-07,2026-02-21,OP25 Door trim,Missing clip: door trim panel,Operator did not follow work instruction,Retrained operators on work instruction
+CA-2615,2026-02-09,2026-02-24,OP40 Seat install,Torque miss: seat bolt,"Human error, new team member",Retrained operators on work instruction
+CA-2616,2026-02-14,2026-02-27,OP31 IP harness,Connector not seated: IP harness,Operator did not follow work instruction,Awareness session held; signed training record
+CA-2617,2026-02-17,2026-03-01,OP62 Fluid fill,Short fill: coolant,Fixture allows a wrong load,Added 100% check at end of line audit
+CA-2618,2026-02-21,2026-03-06,OP47 Underbody,Hose clamp misaligned,"Human error, new team member",Discussed with operator; re-instructed on the standard
+CA-2619,2026-03-02,2026-03-12,OP18 Liftgate,Scratch: liftgate paint,Fixture allows a wrong load,Carrier redesigned with soft contact points only
+CA-2620,2026-03-01,2026-03-15,OP52 Console,Console screw stripped,Tool or process not monitored,Team leader layered audit added to checklist
+CA-2621,2026-03-01,2026-03-16,OP08 Hood fit,Gap out of spec: hood to fender,"Human error, new team member",Shadow board and 5S of station; visual aid at eye level
+CA-2622,2026-02-28,2026-03-17,OP33 Headliner,Headliner clip loose,Operator missed step during rebalance,Operator coached and re-certified on station
+CA-2623,2026-03-04,2026-03-19,OP25 Door trim,Missing clip: door trim panel,Similar part numbers stored side by side,Poka-yoke pin added so the clip cannot be skipped
+CA-2624,2026-03-17,2026-03-28,OP55 Glass,Seal not seated: windshield,Parts presented away from point of use,Added 100% check at end of line audit
+CA-2625,2026-03-17,2026-04-05,OP12 Wheel line,Wrong part: wheel center cap,Operator did not follow work instruction,Operator coached and re-certified on station
+CA-2626,2026-03-27,2026-04-06,OP40 Seat install,Torque miss: seat bolt,Station gives no feedback when the step is missed,"DC nutrunner with torque and angle monitoring, interlocked to line release"
+CA-2627,2026-04-01,2026-04-11,OP33 Headliner,Headliner clip loose,Fixture allows a wrong load,Team leader layered audit added to checklist
+CA-2628,2026-04-05,2026-04-16,OP47 Underbody,Hose clamp misaligned,Operator missed step during rebalance,Retrained operators on work instruction
+CA-2629,2026-04-11,2026-04-21,OP62 Fluid fill,Short fill: coolant,Operator missed step during rebalance,Monitoring for two weeks
+CA-2630,2026-04-10,2026-04-24,OP52 Console,Console screw stripped,Operator did not follow work instruction,Updated work instruction and retrained crew
+CA-2631,2026-04-17,2026-04-26,OP31 IP harness,Connector not seated: IP harness,Operator error,Added 100% check at end of line audit
+CA-2632,2026-04-20,2026-05-03,OP08 Hood fit,Gap out of spec: hood to fender,"Human error, new team member",Reviewed at production meeting
+CA-2633,2026-04-27,2026-05-08,OP55 Glass,Seal not seated: windshield,"Human error, new team member",Robot applies seal bead; bead vision check added
+CA-2634,2026-04-27,2026-05-09,OP47 Underbody,Hose clamp misaligned,Operator did not follow work instruction,Kitting cart with one slot per clip; empty slot is visible
+CA-2635,2026-05-14,2026-05-26,OP31 IP harness,Connector not seated: IP harness,Similar part numbers stored side by side,Increased audit frequency to every 20 units
+CA-2636,2026-05-20,2026-05-29,OP12 Wheel line,Wrong part: wheel center cap,Tool or process not monitored,Added 100% check at end of line audit
+CA-2637,2026-05-23,2026-06-03,OP62 Fluid fill,Short fill: coolant,Fixture allows a wrong load,Fill head redesigned to seal on neck; cannot start unseated
+CA-2638,2026-05-22,2026-06-05,OP55 Glass,Seal not seated: windshield,Operator error,Monitoring for two weeks
+CA-2639,2026-06-07,2026-06-19,OP33 Headliner,Headliner clip loose,Operator error,Moved fastener tray to point of use
+CA-2640,2026-06-09,2026-06-21,OP08 Hood fit,Gap out of spec: hood to fender,Fixture allows a wrong load,Automated gap and flush measurement with PLC limit
+CA-2641,2026-06-16,2026-06-27,OP55 Glass,Seal not seated: windshield,Operator missed step during rebalance,Updated work instruction and retrained crew
+CA-2642,2026-07-04,2026-07-17,OP52 Console,Console screw stripped,Similar part numbers stored side by side,Screw boss redesigned with supplier; thread-forming screw released
+CA-2643,2026-07-10,2026-07-21,OP33 Headliner,Headliner clip loose,Tool or process not monitored,Clip changed to push-lock with click feedback; cannot sit half-engaged
+CA-2644,2026-07-15,2026-07-25,OP55 Glass,Seal not seated: windshield,Fixture allows a wrong load,Locator tabs added to seal; cannot be placed off the flange
+CA-2645,2026-07-15,2026-07-27,OP31 IP harness,Connector not seated: IP harness,Operator did not follow work instruction,Added 100% check at end of line audit
+CA-2646,2026-08-03,2026-08-16,OP47 Underbody,Hose clamp misaligned,Parts presented away from point of use,Vision check of clamp angle before release
+CA-2647,2026-08-22,2026-09-06,OP70 Final line,Label missing: tire placard,"Human error, new team member",Reviewed at production meeting
+CA-2648,2026-09-14,2026-09-24,OP31 IP harness,Connector not seated: IP harness,Fixture allows a wrong load,Team leader layered audit added to checklist
+CA-2649,2026-09-25,2026-10-06,OP12 Wheel line,Wrong part: wheel center cap,Station gives no feedback when the step is missed,Vision system checks cap part number before release
+CA-2650,2026-09-28,2026-10-09,OP70 Final line,Label missing: tire placard,Operator missed step during rebalance,Reviewed at production meeting
+CA-2651,2026-10-21,2026-11-03,OP31 IP harness,Connector not seated: IP harness,Parts presented away from point of use,Moved fastener tray to point of use
+CA-2652,2026-12-04,2026-12-17,OP70 Final line,Label missing: tire placard,Operator error,"Design change: placard bracket locates label, line cannot release without it"
