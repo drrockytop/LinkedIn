@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fix-hold-check"
+version = "0.1.0"
+description = "Sort corrective actions by fix strength and check whether the defect came back. Advisory only."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Matt Alberts" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.4"]
+
+[project.scripts]
+fix-hold = "fixhold.cli:main"
+
+[tool.setuptools]
+packages = ["fixhold"]
+
+[tool.setuptools.package-data]
+fixhold = ["data/*.csv"]
