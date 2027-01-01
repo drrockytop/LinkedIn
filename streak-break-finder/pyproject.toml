@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "streak-break-finder"
+version = "0.1.0"
+description = "Find where your habits actually break, from a simple habit log. Workbench #12."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Matt Alberts" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest==8.3.4"]
+
+[project.scripts]
+streak-break = "streakbreak.cli:main"
+
+[tool.setuptools]
+packages = ["streakbreak"]
+
+[tool.setuptools.package-data]
+streakbreak = ["sample_data/*.csv"]
